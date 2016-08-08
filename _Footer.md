@@ -1,0 +1,1 @@
+[Home](//github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki) &bull; [Canvas](//usfca.instructure.com/courses/1563227) &bull; [Piazza](//piazza.com/usfca/fall2016/cs212/home)
