@@ -7,7 +7,9 @@ Both sections use the same websites. See below for which website to look for wha
 <table>
 <thead><tr><th>Site</th><th>Description</th></tr></thead>
 <tbody>
-<tr align="top"><th align="right"><a href="">Wiki</a></th><td>Includes for all course resources, including the course schedule and syllabus, lecture materials, homework and project writeups, and other resources (such as how to sign up for code review).</td></tr>
+<tr valign="top"><th align="left">[[Wiki|Home]]</th><td>Visit this website for all course resources, including the course schedule and syllabus, lecture materials, homework and project writeups, and other resources (such as how to sign up for code review).</td></tr>
+<tr valign="top"><th align="left"><a href="https://usfca.instructure.com/courses/1563227">Canvas</a></th><td>Visit this website for official grades, quizzes, assignment deadlines, and your progress on the course outcomes.</td></tr>
+<tr valign="top"><th align="left">Piazza</th><td>Visit this website for course announcements, polls, and to post or answer questions.</td></th>
 </tbody>
 </table>
 
