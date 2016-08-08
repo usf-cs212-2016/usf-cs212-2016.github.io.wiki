@@ -1,1 +1,1 @@
-<p align="center"><a href="//github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki">Home</a> &bull; <a href="//usfca.instructure.com/courses/1563227">Canvas</a> &bull; <a href="//piazza.com/usfca/fall2016/cs212/home">Piazza</a></p>
+<p align="center">[[Home|Home]] &bull; <a href="//usfca.instructure.com/courses/1563227">Canvas</a> &bull; <a href="//piazza.com/usfca/fall2016/cs212/home">Piazza</a></p>
