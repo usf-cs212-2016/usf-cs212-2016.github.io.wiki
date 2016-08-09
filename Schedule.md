@@ -1,99 +1,293 @@
-### Week 01
-
 <table width="100%">
 <tbody>
+
+<!-- Week 01 //-->
 <tr valign="top">
 <td nowrap><sup>01</sup></td>
 <td width="33%">
-<sup>08/31 Monday</sup><br/>
-[[Course Syllabus|Syllabus]]
+<sup>0?/?? Monday</sup><br/>
+Pending
 </td>
 
 <td width="33%">
-<sup>08/31 Monday</sup><br/>
-[[Course Syllabus|Syllabus]]
+<sup>0?/?? Wednesday</sup><br/>
+Pending
 </td>
 
 <td width="33%">
-<sup>08/31 Monday</sup><br/>
-[[Course Syllabus|Syllabus]]
-</td>
-
-</tr>
-</tbody>
-</table>
-
-<table width="100%">
-<thead>
-<tr>
-<th colspan="2" width="33%">Monday</th>
-<th colspan="2" width="33%">Wednesday</th>
-<th colspan="2" width="33%">Friday</th>
-</tr>
-</thead>
-
-<tbody>
-<tr valign="top">
-<td align="center" nowrap colspan="2">&nbsp;</td>
-<td align="center" nowrap><sup>08/24</sup></td>
-<td>[[Course Syllabus|Syllabus]]<br>Pending</td>
-<td align="center" nowrap><sup>08/26</sup></td>
-<td>Pending</td>
-</tr>
-</tbody>
-</table>
-
-### Week 02
-
-<table width="100%">
-<thead>
-<tr>
-<th colspan="2" width="33%">Monday</th>
-<th colspan="2" width="33%">Wednesday</th>
-<th colspan="2" width="33%">Friday</th>
-</tr>
-</thead>
-<tbody>
-<tr valign="top">
-
-<td align="center" nowrap><sup>08/29</sup></td>
-<td>
+<sup>0?/?? Friday</sup><br/>
 Pending
-<br/>
-:calendar: <em>Add Deadline</em>
 </td>
-
-<td align="center" nowrap><sup>08/31</sup></td>
-<td>Pending</td>
-
-<td align="center" nowrap><sup>09/02</sup></td>
-<td>Pending</td>
 </tr>
-</tbody>
-</table>
 
-### Week 03
-
-<table width="100%">
-<thead>
-<tr>
-<th colspan="2" width="33%">Monday</th>
-<th colspan="2" width="33%">Wednesday</th>
-<th colspan="2" width="33%">Friday</th>
-</tr>
-</thead>
+<!-- Week 01 //-->
 <tr valign="top">
-<td align="center" nowrap><sup>09/05</sup></td>
-<td align="center"><em>No Class</em></td>
-<td align="center" nowrap><sup>09/07</sup></td>
-<td>Pending</td>
-<td align="center" nowrap><sup>09/09</sup></td>
-<td>
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
 Pending
-<br/>
-:calendar: <em>Drop Deadline</em>
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
+</td>
+</tr>
+
+<!-- Week 01 //-->
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>0?/?? Monday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Wednesday</sup><br/>
+Pending
+</td>
+
+<td width="33%">
+<sup>0?/?? Friday</sup><br/>
+Pending
 </td>
 </tr>
 
 </tbody>
 </table>
+
+<br/>
+*This schedule is only for lecture material. See [Canvas](https://usfca.instructure.com/courses/1563227) for assignment deadlines.*
