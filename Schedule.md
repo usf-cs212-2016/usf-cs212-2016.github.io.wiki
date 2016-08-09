@@ -65,12 +65,12 @@ Lab: JSONWriter
 <td nowrap><sup>04</sup></td>
 <td width="33%">
 <sup>09/12 Monday</sup><br/>
-OOP: Principles
+OOP Principles
 </td>
 
 <td width="33%">
 <sup>09/14 Wednesday</sup><br/>
-OOP: Mutability
+Mutability
 </td>
 
 <td width="33%">
@@ -84,13 +84,13 @@ Lab: ParameterParser
 <td nowrap><sup>05</sup></td>
 <td width="33%">
 <sup>09/19 Monday</sup><br/>
-Inheritance: Basics<br/>
+Inheritance<br/>
 <div align="right"><sub>Project 1 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>09/21 Wednesday</sup><br/>
-Inheritance: Casting
+Casting
 </td>
 
 <td width="33%">
@@ -142,13 +142,13 @@ Exam 1 Retake
 <td nowrap><sup>08</sup></td>
 <td width="33%">
 <sup>10/10 Monday</sup><br/>
-Dynamic Web: Sockets<br/>
+HTTP &amp; Sockets<br/>
 <div align="right"><sub>Project 2 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>10/12 Wednesday</sup><br/>
-Dynamic Web: Servlets
+Jetty &amp; Servlets
 </td>
 
 <td width="33%">
@@ -167,7 +167,7 @@ Lab: HTMLParser
 
 <td width="33%">
 <sup>10/19 Wednesday</sup><br/>
-Dynamic Web: Sessions
+Cookies &amp; Sessions
 </td>
 
 <td width="33%">
@@ -200,13 +200,13 @@ Guest Speaker TBA
 <td nowrap><sup>11</sup></td>
 <td width="33%">
 <sup>10/31 Monday</sup><br/>
-Threads: Motivation<br/>
+Multithreading<br/>
 <div align="right"><sub>Project 3 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>11/02 Wednesday</sup><br/>
-Threads: States
+Thread States
 </td>
 
 <td width="33%">
@@ -221,12 +221,12 @@ Lab: Logging
 <td nowrap><sup>12</sup></td>
 <td width="33%">
 <sup>11/07 Monday</sup><br/>
-Threads: Synchronization
+Synchronization
 </td>
 
 <td width="33%">
 <sup>11/09 Wednesday</sup><br/>
-Threads: Custom Locks
+Custom Locks
 </td>
 
 <td width="33%">
@@ -240,12 +240,12 @@ Lab: MultiReaderLock
 <td nowrap><sup>13</sup></td>
 <td width="33%">
 <sup>11/14 Monday</sup><br/>
-Threads: Work Queues
+Work Queues
 </td>
 
 <td width="33%">
 <sup>11/16 Wednesday</sup><br/>
-Threads: Work Queues
+Work Queues
 </td>
 
 <td width="33%">
