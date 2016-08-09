@@ -197,18 +197,19 @@ Guest Speaker TBA
 <tr valign="top">
 <td nowrap><sup>11</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>10/31 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>11/02 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>11/04 Friday</sup><br/>
 Pending
+<div align="right"><sup><sub>:calendar:</sub></sup> <sub>Withdraw Deadline</sub></div>
 </td>
 </tr>
 
@@ -216,17 +217,17 @@ Pending
 <tr valign="top">
 <td nowrap><sup>12</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>11/07 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>11/09 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>11/11 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -235,17 +236,17 @@ Pending
 <tr valign="top">
 <td nowrap><sup>13</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>11/14 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>11/16 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>11/18 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -254,18 +255,18 @@ Pending
 <tr valign="top">
 <td nowrap><sup>14</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>11/21 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>11/23 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
-Pending
+<sup><s>11/25 Friday</s></sup><br/>
+<em>No Class &ndash; Thanksgiving</em>
 </td>
 </tr>
 
@@ -273,17 +274,17 @@ Pending
 <tr valign="top">
 <td nowrap><sup>15</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>11/28 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>11/30 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>12/02 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -292,18 +293,18 @@ Pending
 <tr valign="top">
 <td nowrap><sup>16</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>12/05 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>12/06 Wednesday</sup><br/>
 Pending
+<div align="right"><sup><sub>:calendar:</sub></sup> <sub>Classes End</sub></div>
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
-Pending
+&nbsp;
 </td>
 </tr>
 
