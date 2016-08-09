@@ -44,7 +44,7 @@ Pending
 <tr valign="top">
 <td nowrap><sup>03</sup></td>
 <td width="33%">
-<sup>09/05 Monday</sup><br/>
+<sup><s>09/05 Monday</s></sup><br/>
 <em>No Class &ndash; Labor Day</em>
 </td>
 
@@ -64,17 +64,17 @@ Pending
 <tr valign="top">
 <td nowrap><sup>04</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>09/12 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>09/14 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>09/16 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -83,17 +83,17 @@ Pending
 <tr valign="top">
 <td nowrap><sup>05</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>09/19 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>09/21 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>09/23 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -102,17 +102,17 @@ Pending
 <tr valign="top">
 <td nowrap><sup>06</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>09/26 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>09/28 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>09/30 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -121,18 +121,18 @@ Pending
 <tr valign="top">
 <td nowrap><sup>07</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
-Pending
+<sup>10/03 Monday</sup><br/>
+Exam 1 Review
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
-Pending
+<sup>10/06 Wednesday</sup><br/>
+<strong>Exam 1 :star:</strong>
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
-Pending
+<sup>10/07 Friday</sup><br/>
+Exam 1 Retake
 </td>
 </tr>
 
