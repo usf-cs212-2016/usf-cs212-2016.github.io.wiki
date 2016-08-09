@@ -1,9 +1,5 @@
-<p>Welcome to <strong>CS 212 Software Development Wiki</strong> for the Fall 2016 semester. Both CS 212-01 and CS 212-02 use the same websites. See below for details!<br/><br/></p>
-<table>
-<tbody>
-<tr valign="top"><th align="left" nowrap>:book: [[Wiki|Home]]</th><td>Visit this wiki for all course resources, including the course schedule and syllabus, lecture materials, homework and project writeups, and other resources (such as how to sign up for code review).</td></tr>
-<tr valign="top"><th align="left" nowrap>:calendar: <a href="https://usfca.instructure.com/courses/1563227">Canvas</a></th><td>Visit this website for official grades, quizzes, and assignment deadlines.</td></tr>
-<tr valign="top"><th align="left" nowrap>:mailbox_with_mail: <a href="https://piazza.com/usfca/fall2016/cs212/home">Piazza</a></th><td>Visit this website for all course communication, such as announcements, polls, and to post or answer student questions.</td></th>
-</tbody>
-</table>
+Welcome to **[[Software Development Wiki|Home]]** for the Fall 2016 sections CS 212-01 and CS 212-02. 
 
+This wiki contains course resources such as the [[course schedule|Schedule]] and [[syllabus|Syllabus]], [[lecture|Lectures]] and [[lab|Labs]] materials (including demo code, quiz links, videos, and more), [[homework|Homework]] and [[project|Projects]] writeups, and other resources (such as how to sign up for [[code review|Code Reviews]]) on this wiki.
+
+:information_source: *Please remember to post all questions on [Piazza](https://piazza.com/usfca/fall2016/cs212/home) instead of emailing the instructor or teacher assistants directly.*
