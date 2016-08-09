@@ -36,7 +36,7 @@ This course gives students experience designing, implementing, testing, and debu
 
 You must have completed CS 112 Introduction to Computer Science II with a grade of C or better.
 
-:warning: You may not take CS 112 and CS 212 concurrently.
+:warning: *You may not take CS 112 and CS 212 concurrently.*
 
 ### Required Materials
 
@@ -110,7 +110,14 @@ Finals week will be reserved for interactive project grading. A signup sheet wil
 
 #### Homework
 
-Homework coding assignments are assigned on a weekly basis and due the following week. Students will often be given class time to work on these assignments, allowing them to get immediate help from the instructor and teacher assistants.
+Homework coding assignments are assigned on a weekly basis and due the following week. Students will often be given class time to work on these assignments, allowing them to get immediate help from the instructor and teacher assistants. 
+
+Homework assignments will receive a late deduction if submitted after the deadline as follows:
+
+- 15% deduction for submissions 15 minutes to 24 hours after the deadline
+- 30% deduction for submissions 24 hours to 48 hours after the deadline
+
+:warning: *Homework assignments submitted over 48 hours after the deadline will not be graded.*
 
 #### Participation
 
@@ -202,11 +209,13 @@ The following are the policies specific to this course. The policies for this cl
 
 ### Class Attendance
 
-Pending
+Students are expected to be on-time to all classes. Attendance is mandatory for all exams, quizzes, guest speakers, and in-class exercises. Exam dates will be posted on the [[course schedule|Schedule]].
 
 ### Late Submissions
 
-Pending
+All exam dates and quiz deadlines are firm. See the [Homework](#homework) and [Projects](#projects) sections for their specific late policies.
+
+Exceptions to this policy are made only in the case of verifiable medical or family emergency. Extensions must be arranged prior to the original deadline unless in case of extreme emergency (such as an emergency room visit).
 
 ### Honor Code Violations
 
