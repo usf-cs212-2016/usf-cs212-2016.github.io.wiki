@@ -5,7 +5,55 @@ This course gives students experience designing, implementing, testing, and debu
 
 ## Course Details
 
-Pending
+### Lectures
+
+:calendar: **Mondays, Wednesdays, Fridays**  
+:clock330: **Section 1:** 3:30pm &ndash; 4:35pm  
+:clock1: **Section 2:** 1:00pm &ndash; 2:05pm  
+:round_pushpin: Lo Schiavo Room G12
+
+### Instructor
+
+**Professor Sophie Engle**  
+:link: [sjengle.cs.usfca.edu](//sjengle.cs.usfca.edu)  
+:envelope: [sjengle@cs.usfca.edu](mailto:sjengle@cs.usfca.edu)  
+:round_pushpin: Harney Room 531/532
+
+**Office Hours**  
+:calendar: Mondays, Thursdays, Fridays  
+:clock230: 2:15pm &ndash; 3:15pm  
+:card_index: *and by appointment*
+
+### Teacher Assistants
+
+**Ethan Wilcox**  
+:envelope: [edwilcox@dons.usfca.edu](mailto:edwilcox@dons.usfca.edu)  
+
+**Thanawut Ananpiriyakul**  
+:envelope: [tananpiriyakul@dons.usfca.edu](mailto:tananpiriyakul@dons.usfca.edu)
+
+### Prerequisites
+
+You must have completed CS 112 Introduction to Computer Science II with a grade of C or better.
+
+:warning: You may not take CS 112 and CS 212 concurrently.
+
+### Required Materials
+
+There are no required books for this class. However, it is recommended that students have a Java reference book. Please see the instructor for recommendations.
+
+### Learning Outcomes
+
+At the end of this course, students should be able to:
+
+  - Independently design programs
+  - Produce professional-quality code
+  - Implement large programs with at least 2,000 lines of code
+  - Design and execute tests to identify software bugs
+  - Repair software bugs, redesigning and refactoring code when necessary
+  - Utilize, analyze, and critique code written by others
+
+Assessment of these outcomes will be done by a combination of quizzes, exams, homework, projects, and code review.
 
 ## Course Requirements
 
