@@ -312,6 +312,23 @@ Demos: Search Engine
 </td>
 </tr>
 
+<!-- Finals //-->
+<tr valign="top">
+<td nowrap><sup>FL</sup></td>
+<td width="33%">
+<sup>12/11 Monday</sup><br/>
+Finals Code Reviews<br/>
+<div align="right"><sub>Project 5 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
+</td>
+
+<td width="33%">
+&nbsp;
+</td>
+
+<td width="33%">
+&nbsp;
+</td>
+</tr>
 </tbody>
 </table>
 
