@@ -25,7 +25,7 @@ To receive a non-failing grade (D&ndash; or higher) for this course, students mu
 - Must pass the functionality tests for a minimum of 2 projects by the withdraw deadline.
 - Must pass the code review process for a minimum of 3 projects by the end of the semester.
 
-:warning: Failure to meet 1 or more of the above requirements will result in an F letter grade for this course.
+**Failure to meet 1 or more of the above requirements will result in an F letter grade for this course.**
 
 ### Grade Breakdown
 
@@ -44,21 +44,29 @@ See below for descriptions of each category.
 
 #### Projects
 
-Pending
+Project assignments place an emphasis on code quality&mdash;it is not enough to achieve correct results. Each project will undergo a rigorous code review checking for specific criteria, such as proper encapsulation and generalization, efficiency, and maintainability. We use a mastery learning approach with projects: students may not move on to the next project until (a) the project produces correct output, and (b) the project passes the code review process.
+
+As such, the project grade will depend on the number of projects completed by each student. The exact grade for each project depends on the submission process. Each student receives one opportunity per project to fix and resubmit the project. Additional resubmissions may result in a point deduction.
+
+Additional details on each project and the project submission process will be posted on the course wiki.
+
+:warning: *Students must pass the functionality tests for at least 2 projects by the withdraw deadline, and must pass the code review process for at least 3 projects by the end of the semester to avoid failing this class.*
 
 #### Exams
 
-Pending
+There will be two exams. The exams are not comprehensive. Instead of a final exam, you will have a final project.
+
+Finals week will be reserved for interactive project grading. A signup sheet will be posted towards the end of the semester. If you have travel plans during finals week, please confirm your travel dates first with the instructor.
+
+:warning: Students must receive a passing letter grade on at least one exam to avoid failing this course.
 
 #### Homework
 
-Pending
+Homework coding assignments are assigned on a weekly basis and due the following week. Students will often be given class time to work on these assignments, allowing them to get immediate help from the instructor and teacher assistants.
 
 #### Participation
 
-Pending
-
-
+Participation assignments include participating in surveys, discussions on Piazza, attendance at guest lectures and other on-campus CS events, quizzes, and more. Quizzes will often be given unannounced at the start of class, but students will often be given an opportunity to retake those quizzes during lab time.
 
 ### Grading Scale
 
@@ -141,6 +149,8 @@ The final letter grade will be assigned according to the following scale:
 Please note this scale is subject to change. See the [Undergraduate Student Regulations](https://www.usfca.edu/catalog/regulations/student) for more information about letter grades and how they are translated into GPA.
 
 ## Course Policies
+
+Pending
 
 ## University Policies 
 
