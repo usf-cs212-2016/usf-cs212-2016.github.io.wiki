@@ -11,12 +11,12 @@
 <td width="33%">
 <sup>08/24 Wednesday</sup><br/>
 [[Course Syllabus|Syllabus]]<br/>
-Pending
+Course Introduction
 </td>
 
 <td width="33%">
 <sup>08/26 Friday</sup><br/>
-Pending
+Lab: Setup
 </td>
 </tr>
 
@@ -25,18 +25,18 @@ Pending
 <td nowrap><sup>02</sup></td>
 <td width="33%">
 <sup>08/29 Monday</sup><br/>
-Pending<br/>
+Data Structures: Basics<br/>
 <div align="right"><sub>Add Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>08/31 Wednesday</sup><br/>
-Pending
+Data Structures: Iteration
 </td>
 
 <td width="33%">
 <sup>09/02 Friday</sup><br/>
-Pending
+Lab: WordIndex
 </td>
 </tr>
 
@@ -50,12 +50,12 @@ Pending
 
 <td width="33%">
 <sup>09/07 Wednesday</sup><br/>
-Pending
+Files and Exceptions
 </td>
 
 <td width="33%">
 <sup>09/09 Friday</sup><br/>
-Pending
+Lab: JSONWriter
 <div align="right"><sub>Drop Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 </tr>
@@ -65,17 +65,17 @@ Pending
 <td nowrap><sup>04</sup></td>
 <td width="33%">
 <sup>09/12 Monday</sup><br/>
-Pending
+OOP: Principles
 </td>
 
 <td width="33%">
 <sup>09/14 Wednesday</sup><br/>
-Pending
+OOP: Mutability
 </td>
 
 <td width="33%">
 <sup>09/16 Friday</sup><br/>
-Pending
+Lab: ParameterParser
 </td>
 </tr>
 
@@ -84,17 +84,18 @@ Pending
 <td nowrap><sup>05</sup></td>
 <td width="33%">
 <sup>09/19 Monday</sup><br/>
-Pending
+Inheritance: Basics<br/>
+<div align="right"><sub>Project 1 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>09/21 Wednesday</sup><br/>
-Pending
+Inheritance: Casting
 </td>
 
 <td width="33%">
 <sup>09/23 Friday</sup><br/>
-Pending
+Lab: FileSorter
 </td>
 </tr>
 
@@ -103,17 +104,17 @@ Pending
 <td nowrap><sup>06</sup></td>
 <td width="33%">
 <sup>09/26 Monday</sup><br/>
-Pending
+Regular Expressions
 </td>
 
 <td width="33%">
 <sup>09/28 Wednesday</sup><br/>
-Pending
+Unit Testing
 </td>
 
 <td width="33%">
 <sup>09/30 Friday</sup><br/>
-Pending
+Lab: LinkParser
 </td>
 </tr>
 
@@ -141,17 +142,18 @@ Exam 1 Retake
 <td nowrap><sup>08</sup></td>
 <td width="33%">
 <sup>10/10 Monday</sup><br/>
-Pending
+Dynamic Web: Sockets<br/>
+<div align="right"><sub>Project 2 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>10/12 Wednesday</sup><br/>
-Pending
+Dynamic Web: Servlets
 </td>
 
 <td width="33%">
 <sup>10/14 Friday</sup><br/>
-Pending
+Lab: HTMLParser
 </td>
 </tr>
 
@@ -165,12 +167,12 @@ Pending
 
 <td width="33%">
 <sup>10/19 Wednesday</sup><br/>
-Pending
+Dynamic Web: Sessions
 </td>
 
 <td width="33%">
 <sup>10/21 Friday</sup><br/>
-Pending
+Lab: MemoryGame
 </td>
 </tr>
 
@@ -198,17 +200,18 @@ Guest Speaker TBA
 <td nowrap><sup>11</sup></td>
 <td width="33%">
 <sup>10/31 Monday</sup><br/>
-Pending
+Threads: Motivation<br/>
+<div align="right"><sub>Project 3 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>11/02 Wednesday</sup><br/>
-Pending
+Threads: States
 </td>
 
 <td width="33%">
 <sup>11/04 Friday</sup><br/>
-Pending
+Lab: Logging
 <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 </tr>
@@ -218,17 +221,17 @@ Pending
 <td nowrap><sup>12</sup></td>
 <td width="33%">
 <sup>11/07 Monday</sup><br/>
-Pending
+Threads: Synchronization
 </td>
 
 <td width="33%">
 <sup>11/09 Wednesday</sup><br/>
-Pending
+Threads: Custom Locks
 </td>
 
 <td width="33%">
 <sup>11/11 Friday</sup><br/>
-Pending
+Lab: MultiReaderLock
 </td>
 </tr>
 
@@ -237,17 +240,17 @@ Pending
 <td nowrap><sup>13</sup></td>
 <td width="33%">
 <sup>11/14 Monday</sup><br/>
-Pending
+Threads: Work Queues
 </td>
 
 <td width="33%">
 <sup>11/16 Wednesday</sup><br/>
-Pending
+Threads: Work Queues
 </td>
 
 <td width="33%">
 <sup>11/18 Friday</sup><br/>
-Pending
+Lab: LinkListing
 </td>
 </tr>
 
@@ -256,12 +259,13 @@ Pending
 <td nowrap><sup>14</sup></td>
 <td width="33%">
 <sup>11/21 Monday</sup><br/>
-Pending
+Databases: SQL Basics<br/>
+<div align="right"><sub>Project 4 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>11/23 Wednesday</sup><br/>
-Pending
+Databases: SQL Joins<br/>
 </td>
 
 <td width="33%">
@@ -275,17 +279,17 @@ Pending
 <td nowrap><sup>15</sup></td>
 <td width="33%">
 <sup>11/28 Monday</sup><br/>
-Pending
+Exam 2 Review
 </td>
 
 <td width="33%">
 <sup>11/30 Wednesday</sup><br/>
-Pending
+<strong>Exam 2</strong: :star: 
 </td>
 
 <td width="33%">
 <sup>12/02 Friday</sup><br/>
-Pending
+Exam 2 Retake
 </td>
 </tr>
 
@@ -294,12 +298,12 @@ Pending
 <td nowrap><sup>16</sup></td>
 <td width="33%">
 <sup>12/05 Monday</sup><br/>
-Pending
+Demos: User Login
 </td>
 
 <td width="33%">
 <sup>12/06 Wednesday</sup><br/>
-Pending
+Demos: Search Engine
 <div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 
