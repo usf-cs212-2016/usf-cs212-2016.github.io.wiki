@@ -5,17 +5,17 @@
 <tr valign="top">
 <td nowrap><sup>01</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+&nbsp;
+</td>
+
+<td width="33%">
+<sup>08/24 Wednesday</sup><br/>
+[[Course Syllabus|Syllabus]]  
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
-Pending
-</td>
-
-<td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>08/26 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -24,17 +24,18 @@ Pending
 <tr valign="top">
 <td nowrap><sup>02</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>08/29 Monday</sup><br/>
+Pending<br/>
+<div align="right"><sup><sub>:calendar:</sub></sup> <sub>Add Deadline</sub></div>
+</td>
+
+<td width="33%">
+<sup>08/31 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
-Pending
-</td>
-
-<td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>09/02 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -43,18 +44,19 @@ Pending
 <tr valign="top">
 <td nowrap><sup>03</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>09/05 Monday</sup><br/>
+<em>No Class &ndash; Labor Day</em>
+</td>
+
+<td width="33%">
+<sup>09/07 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>09/09 Friday</sup><br/>
 Pending
-</td>
-
-<td width="33%">
-<sup>0?/?? Friday</sup><br/>
-Pending
+<div align="right"><sup><sub>:calendar:</sub></sup> <sub>Drop Deadline</sub></div>
 </td>
 </tr>
 
