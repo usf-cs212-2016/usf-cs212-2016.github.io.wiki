@@ -185,4 +185,27 @@ Pending
 </table>
 </span>
 
+## Current Week
+
+[[Current Week|Schedule#Week-01]]
+
+## Week 01
+
+### 08/26 Monday
+
+[[Course Syllabus|Syllabus]]  
+Pending
+
+### 08/28 Friday
+
+Pending
+
+## Week 02
+
+## Week 03
+
+## Week 04
+
+## Week 05
+
 *This schedule is only for lecture material. See [Canvas](https://usfca.instructure.com/courses/1563227) for assignment deadlines.*
