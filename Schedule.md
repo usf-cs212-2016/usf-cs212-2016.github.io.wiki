@@ -50,7 +50,7 @@ Lab: WordIndex
 
 <td width="33%">
 <sup>09/07 Wednesday</sup><br/>
-Files and Exceptions
+Files &amp; Exceptions
 </td>
 
 <td width="33%">
@@ -259,13 +259,13 @@ Lab: LinkListing
 <td nowrap><sup>14</sup></td>
 <td width="33%">
 <sup>11/21 Monday</sup><br/>
-Databases: SQL Basics<br/>
+SQL Basics<br/>
 <div align="right"><sub>Project 4 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>11/23 Wednesday</sup><br/>
-Databases: SQL Joins<br/>
+SQL Joins<br/>
 </td>
 
 <td width="33%">
@@ -298,12 +298,12 @@ Exam 2 Retake
 <td nowrap><sup>16</sup></td>
 <td width="33%">
 <sup>12/05 Monday</sup><br/>
-Demos: User Login
+User Login Demo
 </td>
 
 <td width="33%">
 <sup>12/06 Wednesday</sup><br/>
-Demos: Search Engine
+Search Engine Demo
 <div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 
