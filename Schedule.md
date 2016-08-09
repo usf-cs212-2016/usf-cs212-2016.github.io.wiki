@@ -26,7 +26,7 @@ Pending
 <td width="33%">
 <sup>08/29 Monday</sup><br/>
 Pending<br/>
-<div align="right"><sup><sub>:calendar:</sub></sup> <sub>Add Deadline</sub></div>
+<div align="right"><sub>Add Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 
 <td width="33%">
@@ -56,7 +56,7 @@ Pending
 <td width="33%">
 <sup>09/09 Friday</sup><br/>
 Pending
-<div align="right"><sup><sub>:calendar:</sub></sup> <sub>Drop Deadline</sub></div>
+<div align="right"><sub>Drop Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 </tr>
 
@@ -209,7 +209,7 @@ Pending
 <td width="33%">
 <sup>11/04 Friday</sup><br/>
 Pending
-<div align="right"><sup><sub>:calendar:</sub></sup> <sub>Withdraw Deadline</sub></div>
+<div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 </tr>
 
@@ -300,7 +300,7 @@ Pending
 <td width="33%">
 <sup>12/06 Wednesday</sup><br/>
 Pending
-<div align="right"><sup><sub>:calendar:</sub></sup> <sub>Classes End</sub></div>
+<div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 
 <td width="33%">
