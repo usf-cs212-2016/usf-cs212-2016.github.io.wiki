@@ -25,13 +25,13 @@ Lab: Setup
 <td nowrap><sup>02</sup></td>
 <td width="33%">
 <sup>08/29 Monday</sup><br/>
-Data Structures: Basics<br/>
+Data Structures<br/>
 <div align="right"><sub>Add Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>08/31 Wednesday</sup><br/>
-Data Structures: Iteration
+Iteration
 </td>
 
 <td width="33%">
