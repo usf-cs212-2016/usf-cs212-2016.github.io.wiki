@@ -1,6 +1,29 @@
 ### Week 01
 
 <table width="100%">
+<tbody>
+<tr valign="top">
+<td nowrap><sup>01</sup></td>
+<td width="33%">
+<sup>08/31 Monday</sup><br/>
+[[Course Syllabus|Syllabus]]
+</td>
+
+<td width="33%">
+<sup>08/31 Monday</sup><br/>
+[[Course Syllabus|Syllabus]]
+</td>
+
+<td width="33%">
+<sup>08/31 Monday</sup><br/>
+[[Course Syllabus|Syllabus]]
+</td>
+
+</tr>
+</tbody>
+</table>
+
+<table width="100%">
 <thead>
 <tr>
 <th colspan="2" width="33%">Monday</th>
