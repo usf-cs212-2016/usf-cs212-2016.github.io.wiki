@@ -10,7 +10,7 @@
 
 <td width="33%">
 <sup>08/24 Wednesday</sup><br/>
-[[Course Syllabus|Syllabus]]  
+[[Course Syllabus|Syllabus]]<br/>
 Pending
 </td>
 
@@ -140,17 +140,17 @@ Exam 1 Retake
 <tr valign="top">
 <td nowrap><sup>08</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup>10/10 Monday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
+<sup>10/12 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>10/14 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -159,17 +159,17 @@ Pending
 <tr valign="top">
 <td nowrap><sup>09</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
+<sup><s>10/17 Monday</s></sup><br/>
+<em>No Class &ndash; Fall Break</em>
+</td>
+
+<td width="33%">
+<sup>10/19 Wednesday</sup><br/>
 Pending
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
-Pending
-</td>
-
-<td width="33%">
-<sup>0?/?? Friday</sup><br/>
+<sup>10/21 Friday</sup><br/>
 Pending
 </td>
 </tr>
@@ -178,18 +178,18 @@ Pending
 <tr valign="top">
 <td nowrap><sup>10</sup></td>
 <td width="33%">
-<sup>0?/?? Monday</sup><br/>
-Pending
+<sup>10/24 Monday*</sup><br/>
+Guest Speaker TBA
 </td>
 
 <td width="33%">
-<sup>0?/?? Wednesday</sup><br/>
-Pending
+<sup>10/26 Wednesday*</sup><br/>
+Guest Speaker TBA
 </td>
 
 <td width="33%">
-<sup>0?/?? Friday</sup><br/>
-Pending
+<sup>10/28 Friday*</sup><br/>
+Guest Speaker TBA
 </td>
 </tr>
 
@@ -310,4 +310,5 @@ Pending
 </tbody>
 </table>
 
-*<sub>This schedule is only for lecture material. See [Canvas](https://usfca.instructure.com/courses/1563227) for assignment deadlines.</sub>*
+<sub><em>\*Sophie will be at IEEE VIS this week.</em></sub><br/>
+<sup><em>\*\*This schedule is only for lecture material. See [Canvas](https://usfca.instructure.com/courses/1563227) for assignment deadlines.</em></sup>
