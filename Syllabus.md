@@ -9,7 +9,138 @@ Pending
 
 ## Course Requirements
 
+This course will be a hybrid flipped classroom, with an emphasis on mastery learning. The majority of the grade will be derived from projects and exams.
+
+### Time Commitment
+
+This is a 4 credit course. Lectures will be approximately 65 minutes long, and will consist of a mix of traditional slide-based lectures, interactive code walkthroughs, in-class lab exercises, and in-class quizzes. Students should spend **approximately 10 to 20 hours per week minimum** outside of class on projects, homework assignments, and participation assignments.
+
+:clock8: *Think of this class like a part-time job. If you do not put in the time, you will not make it to the final project. Many students do not pass due to poor time management!*
+
+### Pass Requirements
+
+To receive a non-failing grade (D&ndash; or higher) for this course, students must meet the following minimum requirements:
+
+- Must receive a passing letter grade on at least one exam.
+- Must pass the functionality tests for a minimum of 2 projects by the withdraw deadline.
+- Must pass the code review process for a minimum of 3 projects by the end of the semester.
+
+:warning: Failure to meet 1 or more of the above requirements will result in an F letter grade for this course.
+
+### Grade Breakdown
+
+Students that meet the pass requirements above will have the final grade for this course calculated based on a mix of projects (5), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:
+
+<table>
+<tbody>
+<tr><td align="right">50%</td><td align="left">Projects</td></tr>
+<tr><td align="right">25%</td><td align="left">Exams</td></tr>
+<tr><td align="right">15%</td><td align="left">Homework</td></tr>
+<tr><td align="right">10%</td><td align="left">Participation</td></tr>
+</tbody>
+</table>
+
+See below for descriptions of each category.
+
+#### Projects
+
 Pending
+
+#### Exams
+
+Pending
+
+#### Homework
+
+Pending
+
+#### Participation
+
+Pending
+
+
+
+### Grading Scale
+
+The final letter grade will be assigned according to the following scale:
+
+<table>
+<tbody>
+<tr>
+<td align="right">100% &ge;</td>
+<td align="left"><b>A+</b></td>
+<td align="left">&ge; 97%</td>
+</tr>
+<tr>
+<td align="right">97% &gt;</td>
+<td align="left"><b>A</b></td>
+<td align="left">&ge; 94%</td>
+</tr>
+<tr>
+<td align="right">94% &gt;</td>
+<td align="left"><b>A&ndash;</b></td>
+<td align="left">&ge; 90%</td>
+</tr>
+
+<tr>
+<td align="right">90% &gt;</td>
+<td align="left"><b>B+</b></td>
+<td align="left">&ge; 87%</td>
+</tr>
+<tr>
+<td align="right">87% &gt;</td>
+<td align="left"><b>B</b></td>
+<td align="left">&ge; 84%</td>
+</tr>
+<tr>
+<td align="right">84% &gt;</td>
+<td align="left"><b>B&ndash;</b></td>
+<td align="left">&ge; 80%</td>
+</tr>
+
+<tr>
+<td align="right">80% &gt;</td>
+<td align="left"><b>C+</b></td>
+<td align="left">&ge; 77%</td>
+</tr>
+<tr>
+<td align="right">77% &gt;</td>
+<td align="left"><b>C</b></td>
+<td align="left">&ge; 74%</td>
+</tr>
+<tr>
+<td align="right">74% &gt;</td>
+<td align="left"><b>C&ndash;</b></td>
+<td align="left">&ge; 70%</td>
+</tr>
+
+<tr>
+<td align="right">70% &gt;</td>
+<td align="left"><b>D+</b></td>
+<td align="left">&ge; 67%</td>
+</tr>
+<tr>
+<td align="right">67% &gt;</td>
+<td align="left"><b>D</b></td>
+<td align="left">&ge; 64%</td>
+</tr>
+<tr>
+<td align="right">64% &gt;</td>
+<td align="left"><b>D&ndash;</b></td>
+<td align="left">&ge; 60%</td>
+</tr>
+
+<tr>
+<td align="right">60% &gt;</td>
+<td align="left"><b>F</b></td>
+<td align="left">&ge; 0%</td>
+</tr>
+</tbody>
+</table>
+
+Please note this scale is subject to change. See the [Undergraduate Student Regulations](https://www.usfca.edu/catalog/regulations/student) for more information about letter grades and how they are translated into GPA.
+
+## Course Policies
 
 ## University Policies 
 
@@ -47,6 +178,6 @@ Visit [myusf.usfca.edu/lwc](https://myusf.usfca.edu/student-life/lwc) or call 1-
 
 ### Counseling and Psychological Services
 
-The diverse staff at [Counseling and Psychological Services (CAPS)](https://myusf.usfca.edu/student-health-safety/caps) offers brief individual, couple, and group counseling to student members of our community. CAPS services are confidential and free of charge. Call 1-415-422-6352 for an initial consultation appointment. Having a crisis at 3am? CAPS is still there for you. Telephone consultation through CAPS After Hours is available between the hours of 5:00pm to 8:30am; call the above number and press 2.
+The diverse staff at [Counseling and Psychological Services (CAPS)](https://myusf.usfca.edu/student-health-safety/caps) offers brief individual, couple, and group counseling to student members of our community. CAPS services are confidential and free of charge. Call 1-415-422-6352 for an initial consultation appointment. Having a crisis at 3am? CAPS is still there for you. Telephone consultation through CAPS After Hours is available between the hours of 5:00pm to 8:30am.
 
-Visit [myusf.usfca.edu/caps](https://myusf.usfca.edu/student-health-safety/caps) or call (415) 422-6352 for more information.
+Visit [myusf.usfca.edu/caps](https://myusf.usfca.edu/student-health-safety/caps) or call 1-415-422-6352 for more information.
