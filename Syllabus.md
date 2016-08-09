@@ -219,7 +219,13 @@ Exceptions to this policy are made only in the case of verifiable medical or fam
 
 ### Honor Code Violations
 
-Pending
+All students are expected to know and adhere to the [Academic Honor Code](https://myusf.usfca.edu/academic-integrity/honor-code) of the University of San Francisco. See the [University Policies](#university-policies) section in this syllabus for more information.
+
+**You must never represent another person's work as your own.** Examples of violations include (but are not limited to): copying and pasting code without attribution from the web, copying from another student, and having anyone other than yourself complete your work. It also includes sharing your solutions with others, or working too closely with another student. 
+
+<strong>Flagrant or repeat violations of the honor code will result in an F in the course, a report to the Academic Integrity Committee (AIC), and a report to the Dean.</strong> At the discretion of the instructor, a less severe penalty may be imposed for minor or first offenses. This is at the sole discretion of the instructor and any violation may result in an F in the course.
+
+:warning: *Unauthorized collaboration or discussion that results in the same or very similar code indicates that you have not placed enough independent work into your submission and is a violation of the honor code.*
 
 ## University Policies 
 
