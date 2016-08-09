@@ -289,5 +289,4 @@ Pending
 </tbody>
 </table>
 
-<br/>
-*This schedule is only for lecture material. See [Canvas](https://usfca.instructure.com/courses/1563227) for assignment deadlines.*
+*<sub>This schedule is only for lecture material. See [Canvas](https://usfca.instructure.com/courses/1563227) for assignment deadlines.</sub>*
