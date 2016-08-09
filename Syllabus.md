@@ -106,7 +106,7 @@ There will be two exams. The exams are not comprehensive. Instead of a final exa
 
 Finals week will be reserved for interactive project grading. A signup sheet will be posted towards the end of the semester. If you have travel plans during finals week, please confirm your travel dates first with the instructor.
 
-:warning: Students must receive a passing letter grade on at least one exam to avoid failing this course.
+:warning: *Students must receive a passing letter grade on at least one exam to avoid failing this course.*
 
 #### Homework
 
@@ -197,6 +197,18 @@ The final letter grade will be assigned according to the following scale:
 Please note this scale is subject to change. See the [Undergraduate Student Regulations](https://www.usfca.edu/catalog/regulations/student) for more information about letter grades and how they are translated into GPA.
 
 ## Course Policies
+
+The following are the policies specific to this course. The policies for this class are strict, but students concerned about their grades are welcome to inquire about extra credit opportunities.
+
+### Class Attendance
+
+Pending
+
+### Late Submissions
+
+Pending
+
+### Honor Code Violations
 
 Pending
 
