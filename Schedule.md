@@ -284,7 +284,7 @@ Exam 2 Review
 
 <td width="33%">
 <sup>11/30 Wednesday</sup><br/>
-<strong>Exam 2</strong: :star: 
+<strong>Exam 2</strong> :star: 
 </td>
 
 <td width="33%">
