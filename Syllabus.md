@@ -207,6 +207,10 @@ Please note this scale is subject to change. See the [Undergraduate Student Regu
 
 The following are the policies specific to this course. The policies for this class are strict, but students concerned about their grades are welcome to inquire about extra credit opportunities.
 
+### Piazza Policy
+
+Pending
+
 ### Class Attendance
 
 Students are expected to be on-time to all classes. Attendance is mandatory for all exams, quizzes, guest speakers, and in-class exercises. Exam dates will be posted on the [[course schedule|Schedule]].
