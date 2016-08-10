@@ -127,7 +127,7 @@ Exam 1 Review
 </td>
 
 <td width="33%">
-<sup>10/06 Wednesday</sup><br/>
+<sup>10/05 Wednesday</sup><br/>
 <strong>Exam 1 :star:</strong>
 </td>
 
@@ -316,7 +316,7 @@ Search Engine Demo
 <tr valign="top">
 <td nowrap><sup>FL</sup></td>
 <td width="33%">
-<sup>12/11 Monday</sup><br/>
+<sup>12/12 Monday</sup><br/>
 Finals Code Reviews<br/>
 <div align="right"><sub>Project 5 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
