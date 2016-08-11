@@ -3,6 +3,7 @@
 
 This course gives students experience designing, implementing, testing, and debugging large programs. Students will also get advanced Java programming experience; covering topics such as inheritance, multithreading, networking, database programming, and web development.
 
+<div>
 <table><tbody><tr><td>
 <strong>Table of Contents</strong><br/>
 <a href="#course-details">Course Details</a><br/>
@@ -11,7 +12,7 @@ This course gives students experience designing, implementing, testing, and debu
 <a href="#university-policies">University Policies</a><br/>
 <a href="#student-resources">Student Resources</a>
 </td></tr></tbody></table>
-
+</div>
 
 ## Course Details
 
@@ -87,9 +88,9 @@ Students will receive a 100% if they pass the functionality tests by the project
 
 **Students must pass the functionality requirements for a minimum of 2 projects by the withdraw deadline.** See the [Pass Requirements](#pass-requirements) for more.
 
-<table><tr><td>
+<div><table><tr><td>
 :warning: <em>Since only one project may be under submission at once, this means students must pass the checkpoint and code review for project 1 and the checkpoint for project 2 by the withdraw deadline. It usually takes 4 to 6 weeks for this process.</em>
-</td></tr></table>
+</td></tr></table></div>
 
 ##### Code Reviews
 
@@ -107,9 +108,9 @@ Students will receive a 100% if they pass the code review within 2 submissions a
 
 **Students must pass the design requirements for a minimum of 3 projects by the end of the semester.** See the [Pass Requirements](#pass-requirements) for more.
 
-<table><tr><td>
+<div><table><tr><td>
 :warning: <em>Since only one project may be under submission at once, students must pass the checkpoints and code reviews for projects 1, 2, and 3 by the end of the semester. Assuming 1 submission per week and perfect submissions, this process takes a minimum of 6 weeks to complete!</em>
-</td></tr></table>
+</td></tr></table></div>
 
 ### Exams
 
@@ -152,22 +153,22 @@ To receive a non-failing grade (D&ndash; or higher) for this course, students mu
 
 Meeting the pass requirements does not guarantee a passing grade. See the [Grade Breakdown](#grade-breakdown) section for how the final grade will be calculated.
 
-<table><tr><td>
+<div><table><tr><td>
 :warning: <strong>Failure to meet 1 or more of the above requirements will result in an automatic F letter grade for this course.</strong>
-</td></tr></table>
+</td></tr></table></div>
 
 ### Grade Breakdown
 
 Students that meet the [Pass Requirements](#pass-requirements) will have the final grade for this course calculated based on a mix of projects (5), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:
 
-<table>
+<div><table>
 <tbody>
 <tr><td align="right">50%</td><td align="left">Projects</td></tr>
 <tr><td align="right">25%</td><td align="left">Exams</td></tr>
 <tr><td align="right">15%</td><td align="left">Homework</td></tr>
 <tr><td align="right">10%</td><td align="left">Participation</td></tr>
 </tbody>
-</table>
+</table></div>
 
 See [Course Requirements](#course-requirements) for descriptions of each category.
 
@@ -175,7 +176,7 @@ See [Course Requirements](#course-requirements) for descriptions of each categor
 
 The final letter grade will be assigned according to the following scale:
 
-<table>
+<div><table>
 <tbody>
 <tr>
 <td align="right">100% &ge;</td>
@@ -247,7 +248,7 @@ The final letter grade will be assigned according to the following scale:
 <td align="left">&ge; 0%</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 
 Please note this scale is subject to change. See the [Undergraduate Student Regulations](https://www.usfca.edu/catalog/regulations/student) for more information about letter grades and how they are translated into GPA.
 
@@ -263,9 +264,9 @@ Use [Piazza](https://piazza.com/usfca/fall2016/cs212/home) for all course commun
     
   - Make posts regarding grades or specific solutions **private** to the instructor and teacher assistants. When making private posts, they should always be marked as visible by both the instructor and teacher assistants so there is no confusion.
 
-<table><tr><td>
+<div><table><tr><td>
 :incoming_envelope: Any emails sent directly to the instructor or teacher assistants will redirected to Piazza before being answered. 
-</td></tr></table>
+</td></tr></table></div>
 
 ### Class Attendance
 
@@ -275,19 +276,19 @@ Students are expected to be on-time to all classes. Attendance is mandatory for 
 
 This is a 4 credit course. Lectures will be approximately 65 minutes long, and will consist of a mix of traditional slide-based lectures, interactive code walkthroughs, in-class lab exercises, and in-class quizzes. Students should spend **approximately 10 to 20 hours per week minimum** outside of class on projects, homework assignments, and participation assignments.
 
-<table><tr><td>
+<div><table><tr><td>
 :clock8: 
 <em>Think of this class like a part-time job. If you do not put in the time, you will not make it to the final project. Many students do not pass due to poor time management!</em>
-</td></tr></table>
+</td></tr></table></div>
 
 ### Policy Exceptions
 
 Exceptions to most course policies are made only in the case of verifiable medical or family emergency. Extensions must be arranged prior to the original deadline unless in case of extreme emergency (such as an emergency room visit).
 
-<table><tr><td>
+<div><table><tr><td>
 :airplane:
 <em>Have travel plans for a family event (such as a wedding or graduation) or academic/professional conference (such as Grace Hopper)? Contact the instructor ahead of time to make arrangements. Keep in mind you will likely be asked to submit assignments early versus getting an extension. Please note exceptions will not be made for other events (such as concerts, comic cons, and so on).</em>
-</td></tr></table>
+</td></tr></table></div>
 
 ### Honor Code Violations
 
@@ -297,10 +298,10 @@ All students are expected to know and adhere to the [Academic Honor Code](https:
 
 <strong>Flagrant or repeat violations of the honor code will result in an F in the course, a report to the Academic Integrity Committee (AIC), and a report to the Dean.</strong> At the discretion of the instructor, a less severe penalty may be imposed for minor or first offenses. This is at the sole discretion of the instructor and any violation may result in an F in the course.
 
-<table><tr><td>
+<div><table><tr><td>
 :warning: 
 <em>Unauthorized collaboration or discussion that results in the same or very similar code indicates that you have not placed enough independent work into your submission and is a violation of the honor code.</em>
-</td></tr></table>
+</td></tr></table></div>
 
 ## University Policies 
 
