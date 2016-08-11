@@ -1,7 +1,17 @@
 <h3>Software Development<br/>
 <sup>CS 212-01 &amp; CS 212-02 &bull; Fall 2016 &bull; 4 Credits</sup></h3>
 
-This course gives students experience designing, implementing, testing, and debugging large programs. Students will also get advanced Java programming experience; covering topics such as inheritance, multi-threading, networking, database programming, and web development.
+This course gives students experience designing, implementing, testing, and debugging large programs. Students will also get advanced Java programming experience; covering topics such as inheritance, multithreading, networking, database programming, and web development.
+
+<table><tbody><tr><td>
+<strong>Table of Contents</strong><br/>
+<a href="#course-details">Course Details</a><br/>
+<a href="#course-requirements">Course Requirements</a><br/>
+<a href="#course-policies">Course Policies</a><br/>
+<a href="#university-policies">University Policies</a><br/>
+<a href="#student-resources">Student Resources</a>
+</td></tr></tbody></table>
+
 
 ## Course Details
 
@@ -34,9 +44,9 @@ This course gives students experience designing, implementing, testing, and debu
 
 ### Prerequisites
 
-You must have completed CS 112 Introduction to Computer Science II with a grade of C or better.
+Students must have completed **CS 112 Introduction to Computer Science II** with a grade of C or better.
 
-:warning: *You may not take CS 112 and CS 212 concurrently.*
+:warning: *Students may not take CS 112 and CS 212 concurrently.*
 
 ### Required Materials
 
@@ -57,27 +67,98 @@ Assessment of these outcomes will be done by a combination of quizzes, exams, ho
 
 ## Course Requirements
 
-This course will be a hybrid flipped classroom, with an emphasis on mastery learning. The majority of the grade will be derived from projects and exams.
+This course will be a hybrid flipped classroom, with an emphasis on mastery learning. The majority of the grade will be derived from projects and exams. See the [Grade Breakdown](#grade-breakdown) section for more details.
 
-### Time Commitment
+### Projects
 
-This is a 4 credit course. Lectures will be approximately 65 minutes long, and will consist of a mix of traditional slide-based lectures, interactive code walkthroughs, in-class lab exercises, and in-class quizzes. Students should spend **approximately 10 to 20 hours per week minimum** outside of class on projects, homework assignments, and participation assignments.
+Projects place an emphasis on code quality&mdash;it is not enough to achieve correct results. Each project must pass several functionality tests and then undergo a rigorous code review checking for specific criteria, such as proper encapsulation and generalization, efficiency, and maintainability. 
 
-:clock8: *Think of this class like a part-time job. If you do not put in the time, you will not make it to the final project. Many students do not pass due to poor time management!*
+We use a **mastery learning approach** with projects: students must perfect both the functionality and design of the current project before moving on to the next project. The final project grade will depend on when and how many projects are completed. 
+
+Each project grade is split into two components: the project checkpoint (when the functionality requirements must pass) and the project code review (when the design requirements must pass). **The project checkpoint must be passed before the code review may be passed.**
+
+##### Checkpoints 
+
+Students will receive a 100% if they pass the functionality tests by the project checkpoint deadline. These deadlines are posted on the [[Course Schedule|Schedule]] and in [Canvas](https://usfca.instructure.com/courses/1563227). If students pass the tests early or late, this grade will be adjusted as follows:
+
+  - Receive +5% extra credit if you pass the project functionality tests 1 week before the project checkpoint.
+  
+  - Receive 10% deduction for every week after the project checkpoint it takes to pass the project functionality tests, up to a maximum of 30%.
+
+**Students must pass the functionality requirements for a minimum of 2 projects by the withdraw deadline.** See the [Pass Requirements](#pass-requirements) for more.
+
+<table><tr><td>
+:warning: <em>Since only one project may be under submission at once, this means students must pass the checkpoint and code review for project 1 and the checkpoint for project 2 by the withdraw deadline. It usually takes 4 to 6 weeks for this process.</em>
+</td></tr></table>
+
+##### Code Reviews
+
+Once students have passed the project checkpoint, they may sign up for code review with the instructor or teacher assistant. If students do not pass, they must address all of the comments brought up during code review, verify they are passing the functionality tests, and then resubmit their project for another code review.
+
+Students will receive a 100% if they pass the code review within 2 submissions and there is never more than 2 weeks between submissions. Otherwise, the project grade will be adjusted as follows:
+
+  - Receive +5% extra credit if you pass the first code review within a week of passing the project functionality.
+  
+  - Receive --5% deduction if the projects are resubmitted without addressing the comments.
+  
+  - Receive --5% deduction if the projects are resubmitted without passing the functionality tests first.
+  
+  - Receive --5% deduction if more than 2 weeks passes between resubmissions. 
+
+**Students must pass the design requirements for a minimum of 3 projects by the end of the semester.** See the [Pass Requirements](#pass-requirements) for more.
+
+<table><tr><td>
+:warning: <em>Since only one project may be under submission at once, students must pass the checkpoints and code reviews for projects 1, 2, and 3 by the end of the semester. Assuming 1 submission per week and perfect submissions, this process takes a minimum of 6 weeks to complete!</em>
+</td></tr></table>
+
+### Exams
+
+There will be two exams. The exams are *not* comprehensive. Each exam will have a retake opportunity where students may earn back a small fraction of the points missed on the original attempt. 
+
+Instead of a final exam, students will have a final project graded during finals week. A signup sheet will be posted towards the end of the semester. If you have travel plans during finals week, please confirm your travel dates first with the instructor.
+
+:warning: *Students must receive a passing letter grade on at least one exam (including retakes).*
+
+### Homework
+
+Homework assignments are assigned on a weekly basis and due the following week. Students will often be given class time to work on these assignments, allowing them to get immediate help from the instructor and teacher assistants. 
+
+Homework will receive a late deduction if submitted after the deadline as follows:
+
+- --15% deduction for homework submitted 15 minutes to 24 hours after the deadline
+- --30% deduction for homework submitted 24 hours to 48 hours after the deadline
+
+:alarm_clock: *Homework submitted over 48 hours after the deadline will not be graded.*
+
+### Participation
+
+Participation assignments include participating in surveys, discussions on Piazza, attendance at guest lectures and other on-campus CS events, quizzes, and more. Quizzes may be given unannounced at the start of class, but students will often be given an opportunity to retake those quizzes during lab time.
+
+:alarm_clock: *Late submissions are not accepted for participation assignments.*
+
+## Course Policies
+
+The following are the policies specific to this course. The policies for this class are strict, but students concerned about their grades are welcome to inquire about extra credit opportunities.
 
 ### Pass Requirements
-
+ 
 To receive a non-failing grade (D&ndash; or higher) for this course, students must meet the following minimum requirements:
 
-- Must receive a passing letter grade on at least one exam.
-- Must pass the functionality tests for a minimum of 2 projects by the withdraw deadline.
-- Must pass the code review process for a minimum of 3 projects by the end of the semester.
+  - **Requirement 1:** Students must receive a passing letter grade on at least one exam (including retakes). See the [Exams](#exams) section for details.
 
-**Failure to meet 1 or more of the above requirements will result in an F letter grade for this course.**
+  - **Requirement 2:** Students must pass the functionality requirements for a minimum of 2 projects by the withdraw deadline. See the [Project Checkpoints](#project-checkpoints) section for details.
+
+  - **Requirement 3:** Students must pass the design requirements for a minimum of 3 projects by the end of the semester. See the [Project Code Reviews](#project-code-reviews) section for details.
+
+Meeting the pass requirements does not guarantee a passing grade. See the [Grade Breakdown](#grade-breakdown) section for how the final grade will be calculated.
+
+<table><tr><td>
+:warning: <strong>Failure to meet 1 or more of the above requirements will result in an automatic F letter grade for this course.</strong>
+</td></tr></table>
 
 ### Grade Breakdown
 
-Students that meet the pass requirements above will have the final grade for this course calculated based on a mix of projects (5), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:
+Students that meet the [Pass Requirements](#pass-requirements) will have the final grade for this course calculated based on a mix of projects (5), exams (2), homework, and participation assignments (including quizzes). The specific breakdown is as follows:
 
 <table>
 <tbody>
@@ -88,40 +169,7 @@ Students that meet the pass requirements above will have the final grade for thi
 </tbody>
 </table>
 
-See below for descriptions of each category.
-
-#### Projects
-
-Project assignments place an emphasis on code quality&mdash;it is not enough to achieve correct results. Each project will undergo a rigorous code review checking for specific criteria, such as proper encapsulation and generalization, efficiency, and maintainability. We use a mastery learning approach with projects: students may not move on to the next project until (a) the project produces correct output, and (b) the project passes the code review process.
-
-As such, the project grade will depend on the number of projects completed by each student. The exact grade for each project depends on the submission process. Each student receives one opportunity per project to fix and resubmit the project. Additional resubmissions may result in a point deduction.
-
-Additional details on each project and the project submission process will be posted on the course wiki.
-
-:warning: *Students must pass the functionality tests for at least 2 projects by the withdraw deadline, and must pass the code review process for at least 3 projects by the end of the semester to avoid failing this class.*
-
-#### Exams
-
-There will be two exams. The exams are not comprehensive. Instead of a final exam, you will have a final project.
-
-Finals week will be reserved for interactive project grading. A signup sheet will be posted towards the end of the semester. If you have travel plans during finals week, please confirm your travel dates first with the instructor.
-
-:warning: *Students must receive a passing letter grade on at least one exam to avoid failing this course.*
-
-#### Homework
-
-Homework coding assignments are assigned on a weekly basis and due the following week. Students will often be given class time to work on these assignments, allowing them to get immediate help from the instructor and teacher assistants. 
-
-Homework assignments will receive a late deduction if submitted after the deadline as follows:
-
-- 15% deduction for submissions 15 minutes to 24 hours after the deadline
-- 30% deduction for submissions 24 hours to 48 hours after the deadline
-
-:warning: *Homework assignments submitted over 48 hours after the deadline will not be graded.*
-
-#### Participation
-
-Participation assignments include participating in surveys, discussions on Piazza, attendance at guest lectures and other on-campus CS events, quizzes, and more. Quizzes will often be given unannounced at the start of class, but students will often be given an opportunity to retake those quizzes during lab time.
+See [Course Requirements](#course-requirements) for descriptions of each category.
 
 ### Grading Scale
 
@@ -203,49 +251,94 @@ The final letter grade will be assigned according to the following scale:
 
 Please note this scale is subject to change. See the [Undergraduate Student Regulations](https://www.usfca.edu/catalog/regulations/student) for more information about letter grades and how they are translated into GPA.
 
-## Course Policies
-
-The following are the policies specific to this course. The policies for this class are strict, but students concerned about their grades are welcome to inquire about extra credit opportunities.
-
 ### Piazza Policy
 
-Pending
+Use [Piazza](https://piazza.com/usfca/fall2016/cs212/home) for all course communication. When making posts, keep the following in mind:
+
+  - Make a **public post** when appropriate. This lets us answer questions once for both sections. You can **post anonymously** if you are uncomfortable with attaching your name to a post or a response.
+
+  - Do **not post code** on Piazza. If you have a question regarding your specific code, please commit and push your code to your GitHub repository and post a link. That ensures only those with access to your repository (instructor and teacher assistants) will see your code.
+
+    Small code snippets (under 5 lines) are okay as long as they are not revealing a homework, quiz, or project solution. For example, it is okay to post a small snippet from lecture and ask for clarification. It is not okay to publicly post the exact 1 line regular expression code needed to answer a quiz question.
+    
+  - Make posts regarding grades or specific solutions **private** to the instructor and teacher assistants. When making private posts, they should always be marked as visible by both the instructor and teacher assistants so there is no confusion.
+
+<table><tr><td>
+:incoming_envelope: Any emails sent directly to the instructor or teacher assistants will redirected to Piazza before being answered. 
+</td></tr></table>
 
 ### Class Attendance
 
 Students are expected to be on-time to all classes. Attendance is mandatory for all exams, quizzes, guest speakers, and in-class exercises. Exam dates will be posted on the [[course schedule|Schedule]].
 
-### Late Submissions
+### Time Commitment
 
-All exam dates and quiz deadlines are firm. See the [Homework](#homework) and [Projects](#projects) sections for their specific late policies.
+This is a 4 credit course. Lectures will be approximately 65 minutes long, and will consist of a mix of traditional slide-based lectures, interactive code walkthroughs, in-class lab exercises, and in-class quizzes. Students should spend **approximately 10 to 20 hours per week minimum** outside of class on projects, homework assignments, and participation assignments.
 
-Exceptions to this policy are made only in the case of verifiable medical or family emergency. Extensions must be arranged prior to the original deadline unless in case of extreme emergency (such as an emergency room visit).
+<table><tr><td>
+:clock8: 
+<em>Think of this class like a part-time job. If you do not put in the time, you will not make it to the final project. Many students do not pass due to poor time management!</em>
+</td></tr></table>
+
+### Policy Exceptions
+
+Exceptions to most course policies are made only in the case of verifiable medical or family emergency. Extensions must be arranged prior to the original deadline unless in case of extreme emergency (such as an emergency room visit).
+
+<table><tr><td>
+:airplane:
+<em>Have travel plans for a family event (such as a wedding or graduation) or academic/professional conference (such as Grace Hopper)? Contact the instructor ahead of time to make arrangements. Keep in mind you will likely be asked to submit assignments early versus getting an extension. Please note exceptions will not be made for other events (such as concerts, comic cons, and so on).</em>
+</td></tr></table>
 
 ### Honor Code Violations
 
-All students are expected to know and adhere to the [Academic Honor Code](https://myusf.usfca.edu/academic-integrity/honor-code) of the University of San Francisco. See the [University Policies](#university-policies) section in this syllabus for more information.
+All students are expected to know and adhere to the [Academic Honor Code](https://myusf.usfca.edu/academic-integrity/honor-code) of the University of San Francisco. See the [University Policies](#university-policies) section for more information.
 
 **You must never represent another person's work as your own.** Examples of violations include (but are not limited to): copying and pasting code without attribution from the web, copying from another student, and having anyone other than yourself complete your work. It also includes sharing your solutions with others, or working too closely with another student. 
 
 <strong>Flagrant or repeat violations of the honor code will result in an F in the course, a report to the Academic Integrity Committee (AIC), and a report to the Dean.</strong> At the discretion of the instructor, a less severe penalty may be imposed for minor or first offenses. This is at the sole discretion of the instructor and any violation may result in an F in the course.
 
-:warning: *Unauthorized collaboration or discussion that results in the same or very similar code indicates that you have not placed enough independent work into your submission and is a violation of the honor code.*
+<table><tr><td>
+:warning: 
+<em>Unauthorized collaboration or discussion that results in the same or very similar code indicates that you have not placed enough independent work into your submission and is a violation of the honor code.</em>
+</td></tr></table>
 
 ## University Policies 
 
 All students at the University of San Francisco are subject to several [University Policies](https://www.usfca.edu/catalog/policies). Some of these are highlighted below. Visit [usfca.edu/catalog/policies](https://www.usfca.edu/catalog/policies) for a full list of these policies.
 
-### Academic Integrity
+### Academic Integrity 
 
-Pending
+As a Jesuit institution committed to *cura personalis*---the care and education of the whole person---USF has an obligation to embody and foster the values of honesty and integrity. USF upholds the standards of honesty and integrity from all members of the academic community. 
+
+All students are expected to know and adhere to the University's [Academic Honor Code](https://myusf.usfca.edu/academic-integrity/honor-code). The policy includes standards of "honesty and integrity" that cover cheating, plagiarism, and academic fraud. This includes the use of unauthorized materials, participating in unauthorized collaboration, copying without attribution work from the web or elsewhere, sharing your work without authorization on the web or elsewhere, and in any way representing the work of others as one's own.
+
+The course-specific penalties for violating the academic honor code are described in the [Course Policies](#honor-code-violations) section of this syllabus.
+
+:information_source: Visit [myusf.usfca.edu/academic-integrity](https://myusf.usfca.edu/academic-integrity/honor-code) for more. 
 
 ### Student Conduct
 
-Pending
+All students are expected to behave in accordance with the [Student Conduct Code](http://myusf.usfca.edu/fogcutter/student-conduct/section-5-prohibited-conduct) and other [University Policies](https://www.usfca.edu/catalog/policies).
+
+Open discussion and disagreement is encouraged when done respectfully and in the spirit of academic discourse. There are also a variety of behaviors that, while not against a specific University policy, may create disruption in this course. Students whose behavior is disruptive or who fail to comply with the instructor may be dismissed from the class for the remainder of the class period and may need to meet with the instructor or Dean prior to returning to the next class period. If necessary, referrals may also be made to the [Student Conduct Process](https://myusf.usfca.edu/student-health-safety/student-conduct/conduct-process) for violations of the [Student Conduct Code](http://myusf.usfca.edu/fogcutter/student-conduct/section-5-prohibited-conduct).
+
+:information_source: Visit [myusf.usfca.edu/student-conduct](https://myusf.usfca.edu/student-health-safety/student-conduct/) or [myusf.usfca.edu/fogcutter](http://myusf.usfca.edu/fogcutter) for more.
 
 ### Mandatory Reporting
 
-Pending
+As an instructor, one of my responsibilities is to help create a safe learning environment on our campus. I also have a mandatory reporting responsibility related to my role as a faculty member. I am required to share information regarding sexual misconduct or information about a crime that may have occurred on USFs campus with the University. 
+
+Here are other resources:
+
+  - To report any sexual misconduct, students may visit Anna Bartkowski (UC 5th floor) or visit [www.usfca.edu/studentlife/safer](https://myusf.usfca.edu/title-ix) to see many other options.
+
+  - Students may speak to someone confidentially, or report a sexual assault confidentially by contacting [Counseling and Psychological Services](http://myusf.usfca.edu/student-health-safety/caps) at 1-415-422-6352. 
+  
+  - Visit USFs Callisto website at [www.usfca.callistocampus.org](http://www.usfca.callistocampus.org/) to find out more about reporting a sexual assault at USF.
+
+  - For an off-campus resource, contact San Francisco Women Against Rape (SFWAR) (415) 647-7273 ([www.sfwar.org](http://www.sfwar.org/)).
+
+:information_source: Visit [usfca.edu/studentlife/safer](//www.usfca.edu/studentlife/safer) for more.
 
 ## Student Resources
 
@@ -257,16 +350,16 @@ The University of San Francisco is committed to providing equal access to studen
 
 If you are eligible for accommodations, please request that your accommodation letter be sent to me as soon as possible (students are encouraged to contact SDS at the beginning of the semester), as accommodations are not retroactive. Once I have been notified by SDS of your accommodations we can discuss your accommodations and ensure your access to this class or clinical setting. 
 
-Visit [myusf.usfca.edu/sds](https://myusf.usfca.edu/student-life/sds) or call 1-415-422-2613 for more information.
+:information_source: Visit [myusf.usfca.edu/sds](https://myusf.usfca.edu/student-life/sds) or call 1-415-422-2613 for more.
 
 ### Learning and Writing Center
 
 The [Learning and Writing Center](https://myusf.usfca.edu/student-life/lwc) provides assistance to students in their academic pursuits. Services are free to all USF students and include individual and group tutoring appointments, writing assistance provided by Rhetoric and Composition professors, and consultations to develop specific study strategies and approaches. International students may also contact the Center to learn more about communicating with professors and general academic study skills. 
 
-Visit [myusf.usfca.edu/lwc](https://myusf.usfca.edu/student-life/lwc) or call 1-415-422-6713 for more information.
+:information_source: Visit [myusf.usfca.edu/lwc](https://myusf.usfca.edu/student-life/lwc) or call 1-415-422-6713 for more.
 
 ### Counseling and Psychological Services
 
 The diverse staff at [Counseling and Psychological Services (CAPS)](https://myusf.usfca.edu/student-health-safety/caps) offers brief individual, couple, and group counseling to student members of our community. CAPS services are confidential and free of charge. Call 1-415-422-6352 for an initial consultation appointment. Having a crisis at 3am? CAPS is still there for you. Telephone consultation through CAPS After Hours is available between the hours of 5:00pm to 8:30am.
 
-Visit [myusf.usfca.edu/caps](https://myusf.usfca.edu/student-health-safety/caps) or call 1-415-422-6352 for more information.
+:information_source: Visit [myusf.usfca.edu/caps](https://myusf.usfca.edu/student-health-safety/caps) or call 1-415-422-6352 for more.
