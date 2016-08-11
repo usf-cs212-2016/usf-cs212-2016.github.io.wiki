@@ -109,7 +109,8 @@ Students will receive a 100% if they pass the code review within 2 submissions a
 **Students must pass the design requirements for a minimum of 3 projects by the end of the semester.** See the [Pass Requirements](#pass-requirements) for more.
 
 <div><table><tr><td>
-:warning: <em>Since only one project may be under submission at once, students must pass the checkpoints and code reviews for projects 1, 2, and 3 by the end of the semester. Assuming 1 submission per week and perfect submissions, this process takes a minimum of 6 weeks to complete!</em>
+:warning: 
+<em>Since only one project may be under submission at once, students must pass the checkpoints and code reviews for projects 1, 2, and 3 by the end of the semester. Assuming 1 submission per week and perfect submissions, this process takes a minimum of 6 weeks to complete!</em>
 </td></tr></table></div>
 
 ### Exams
@@ -118,7 +119,7 @@ There will be two exams. The exams are *not* comprehensive. Each exam will have 
 
 Instead of a final exam, students will have a final project graded during finals week. A signup sheet will be posted towards the end of the semester. If you have travel plans during finals week, please confirm your travel dates first with the instructor.
 
-:warning: *Students must receive a passing letter grade on at least one exam (including retakes).*
+**Students must receive a passing letter grade on at least one exam (including retakes).** See the [Pass Requirements](#pass-requirements) for more.
 
 ### Homework
 
@@ -154,7 +155,8 @@ To receive a non-failing grade (D&ndash; or higher) for this course, students mu
 Meeting the pass requirements does not guarantee a passing grade. See the [Grade Breakdown](#grade-breakdown) section for how the final grade will be calculated.
 
 <div><table><tr><td>
-:warning: <strong>Failure to meet 1 or more of the above requirements will result in an automatic F letter grade for this course.</strong>
+:warning: 
+<strong>Failure to meet 1 or more of the above requirements will result in an automatic F letter grade for this course.</strong>
 </td></tr></table></div>
 
 ### Grade Breakdown
@@ -265,7 +267,8 @@ Use [Piazza](https://piazza.com/usfca/fall2016/cs212/home) for all course commun
   - Make posts regarding grades or specific solutions **private** to the instructor and teacher assistants. When making private posts, they should always be marked as visible by both the instructor and teacher assistants so there is no confusion.
 
 <div><table><tr><td>
-:incoming_envelope: Any emails sent directly to the instructor or teacher assistants will redirected to Piazza before being answered. 
+:incoming_envelope: 
+<em>Any emails sent directly to the instructor or teacher assistants will redirected to Piazza before being answered.</em>
 </td></tr></table></div>
 
 ### Class Attendance
