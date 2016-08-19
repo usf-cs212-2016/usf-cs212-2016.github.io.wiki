@@ -76,42 +76,9 @@ Projects place an emphasis on code quality&mdash;it is not enough to achieve cor
 
 We use a **mastery learning approach** with projects: students must perfect both the functionality and design of the current project before moving on to the next project. The final project grade will depend on when and how many projects are completed. 
 
-Each project grade is split into two components: the project checkpoint (when the functionality requirements must pass) and the project code review (when the design requirements must pass). **The project checkpoint must be passed before the code review may be passed.**
+Each project grade is split into two components: functionality (evaluated with project checkpoints) and design (evaluated with code reviews). The project checkpoint must be passed before the code review may be passed, you must pass code review for each project sequentially, and only one project per week may be submitted for review. See the [[Projects]] page for more details on how projects will be graded.
 
-##### Checkpoints 
-
-Students will receive a 100% if they pass the functionality tests by the project checkpoint deadline. These deadlines are posted on the [[Course Schedule|Schedule]] and in [Canvas](https://usfca.instructure.com/courses/1563227). If students pass the tests early or late, this grade will be adjusted as follows:
-
-  - Receive +5% extra credit if you pass the project functionality tests 1 week before the project checkpoint.
-  
-  - Receive 10% deduction for every week after the project checkpoint it takes to pass the project functionality tests, up to a maximum of 30%.
-
-**Students must pass the functionality requirements for a minimum of 2 projects by the withdraw deadline.** See the [Pass Requirements](#pass-requirements) for more.
-
-<div><table><tr><td>
-:warning: <em>Since only one project may be under submission at once, this means students must pass the checkpoint and code review for project 1 and the checkpoint for project 2 by the withdraw deadline. It usually takes 4 to 6 weeks for this process.</em>
-</td></tr></table></div>
-
-##### Code Reviews
-
-Once students have passed the project checkpoint, they may sign up for code review with the instructor or teacher assistant. If students do not pass, they must address all of the comments brought up during code review, verify they are passing the functionality tests, and then resubmit their project for another code review.
-
-Students will receive a 100% if they pass the code review within 2 submissions and there is never more than 2 weeks between submissions. Otherwise, the project grade will be adjusted as follows:
-
-  - Receive +5% extra credit if you pass the first code review within a week of passing the project functionality.
-  
-  - Receive –5% deduction if the projects are resubmitted without addressing the comments.
-  
-  - Receive –5% deduction if the projects are resubmitted without passing the functionality tests first.
-  
-  - Receive –5% deduction if more than 2 weeks passes between resubmissions. 
-
-**Students must pass the design requirements for a minimum of 3 projects by the end of the semester.** See the [Pass Requirements](#pass-requirements) for more.
-
-<div><table><tr><td>
-:warning: 
-<em>Since only one project may be under submission at once, students must pass the checkpoints and code reviews for projects 1, 2, and 3 by the end of the semester. Assuming 1 submission per week and perfect submissions, this process takes a minimum of 6 weeks to complete!</em>
-</td></tr></table></div>
+**Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least one project by the withdraw deadline, and must pass the functionality and design requirements for a minimum of 3 projects by the end of the semester.** See the [Pass Requirements](#pass-requirements) for more. 
 
 ### Exams
 
@@ -148,9 +115,9 @@ To receive a non-failing grade (D&ndash; or higher) for this course, students mu
 
   - **Requirement 1:** Students must receive a C letter grade or higher on at least one exam (including retakes). See the [Exams](#exams) section for details.
 
-  - **Requirement 2:** Students must pass the functionality requirements for a minimum of 2 projects by the withdraw deadline. See the [Project Checkpoints](#project-checkpoints) section for details.
+  - **Requirement 2:** Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least one project by the withdraw deadline. See the [Project Checkpoints](#project-checkpoints) section for details.
 
-  - **Requirement 3:** Students must pass the design requirements for a minimum of 3 projects by the end of the semester. See the [Project Code Reviews](#project-code-reviews) section for details.
+  - **Requirement 3:** Students must pass the functionality and design requirements for a minimum of 3 projects by the end of the semester. See the [Project Code Reviews](#project-code-reviews) section for details.
 
 Meeting the pass requirements does not guarantee a passing grade. See the [Grade Breakdown](#grade-breakdown) section for how the final grade will be calculated.
 
