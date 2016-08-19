@@ -3,9 +3,6 @@
 [[Schedule|Schedule]]  
 [[Syllabus|Syllabus]]
 
-[[Lectures|Lectures]]  
-[[Labs|Labs]]
-
 [[Homework|Homework]]  
 [[Projects|Projects]]
 
