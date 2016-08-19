@@ -1,12 +1,24 @@
-[Project Grading](#project-grading)  
-[Project Functionality](#project-functionality)  
-[Project Design](#project-design)
-
-[[Project 1 Inverted Index|Project 1]]  
-[[Project 2 Partial Search|Project 2]]  
-[[Project 3 Web Crawler|Project 3]]  
-[[Project 4 Multithreading|Project 4]]  
+<table>
+<thead>
+<tr><th>General Information</th><th>Specifications</th></tr>
+</thead>
+<tbody>
+<tr valign="top"><td><p>
+<a href="#project-functionality">Project Functionality</a><br/>
+<a href="#project-design">Project Design</a><br/>
+<a href="#extra-credit">Project Extra Credit</a></p>
+<a href="#time-management">Time Management</a>
+</td>
+<td>
+[[Project 1 Inverted Index|Project 1]]<br/>
+[[Project 2 Partial Search|Project 2]]<br/>
+[[Project 3 Web Crawler|Project 3]]<br/>
+[[Project 4 Multithreading|Project 4]]<br/>
 [[Project 5 Search Engine|Project 5]]
+</td>
+</tr>
+</tbody>
+</table>
 
 # Projects
 
