@@ -3,10 +3,11 @@
 <tr><th>General Information</th><th>Specifications</th></tr>
 </thead>
 <tbody>
-<tr valign="top"><td><p>
-<a href="#project-functionality">Project Functionality</a><br/>
-<a href="#project-design">Project Design</a><br/>
-<a href="#extra-credit">Project Extra Credit</a></p>
+<tr valign="top"><td>
+<a href="#project-grading">Project Grading</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#project-functionality">Project Functionality</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#project-design">Project Design</a><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#project-extra-credit">Project Extra Credit</a><br/>
 <a href="#time-management">Time Management</a>
 </td>
 <td>
@@ -20,7 +21,7 @@
 </tbody>
 </table>
 
-# Projects
+# Project Grading
 
 Each project grade is split into two components: functionality (evaluated with project checkpoints) and design (evaluated with code reviews). The following sections describe how these will be evaluated in more detail.
 
@@ -30,9 +31,9 @@ In all cases, each project *must* incorporate the functionality and design of th
 
 The functionality of your projects will be evaluated using automated system tests (testing only the final output of your program). You must receive a 100% on these tests to pass the project functionality. All tests will be released&mdash;there will not be any hidden tests that you will be required to also pass.
 
-Since you must pass 100% of the tests, your project functionality grade is based not on *what* tests you pass but *when* you pass those tests. See the [Checkpoints](#checkpoints) section below for details.
+Since you must pass 100% of the tests, your project functionality grade is based not on *what* tests you pass but *when* you pass those tests. See the section below for details.
 
-### Checkpoints 
+### Checkpoint Grading
 
 You will receive a 100% if you pass the functionality tests by the project checkpoint deadline. These deadlines are posted on the [[Course Schedule|Schedule]] and in [Canvas](https://usfca.instructure.com/courses/1563227). 
 
@@ -56,14 +57,14 @@ Check the [[Schedule]] for the latest checkpoint deadlines.
 
 The grading for the [[final project|Project 5]] is slightly different since it will be graded during finals week. Check the [[project specification|Project 5]] for details.
 
-### Verification
+### Checkpoint Verification
 
 You do not automatically pass project functionality when the tests are passing locally on your system. Your project functionality must be verified by an instructor or TA.
 
 :construction: *The process for this is TBA.*
 
 <table><tbody><tr><td><div>
-:ballot_box_with_check: You <em>may</em> submit projects 1, 2, and 3 for functionality testing at the same time (although this is <em>NOT</em> recommended). This is only advantageous if you fall behind and are trying to make <strong>Requirement 2</strong> of the <a href="https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Syllabus#pass-requirements">Pass Requirements</a> in the syllabus. This is not true for code review, however. See below for details.
+:ballot_box_with_check: You <em>may</em> submit projects 1, 2, and 3 for functionality testing at the same time (although this is <em>NOT</em> recommended). This is only advantageous if you fall behind and are trying to make the project <a href="https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Syllabus#pass-requirements">Pass Requirements</a> in the syllabus.
 </div></td></tr></tbody></table>
 
 ## Project Design
@@ -76,13 +77,13 @@ We will use **20 minute one-on-one code reviews** with either the instructor or 
 - Your code should be encapsulated, generalized, and reusable.
 - Your code should be memory-efficient and time-efficient within reason. 
 
-This list is not exhaustive, and exactly what we look for will vary by project. To be eligible for code review, you must first pass the functionality for that project. You may only request code review for one project per week, and must have projects reviewed sequentially.  
+This list is not exhaustive, and exactly what we look for will vary by project. To be eligible for code review, you must first pass the functionality for that project. You may only request code review for one project per week. Projects will be reviewed one-at-a-time and sequentially (project 1 must pass before project 2 will be reviewed, and so on).
 
 <table><tbody><tr><td><div>
 :hourglass: Each code review is 20 minutes long. If we run out of time to review all of your code, you will have to follow the resubmission process before the remainder of your code will be reviewed. Please address small things before your code review so we can focus on more important matters. Make sure your code follows a style and naming convention, is well documented, and passes all tests locally and remotely. 
 </div></td></tr></tbody></table> 
 
-### Code Reviews
+### Code Review Grading
 
 You will receive a 100% when you pass the code review (no matter how many resubmissions it takes). The results of each code review may be:
 
@@ -106,19 +107,19 @@ Otherwise, you may resubmit your project for code review as many times as it tak
 :memo: You need to re-verify your project is passing the functionality tests before every code review! 
 </div></td></tr></tbody></table>
 
-### Appointments
+### Code Review Appointments
 
 :construction: *The process for this is TBA.*
 
-## Extra Credit
+## Project Extra Credit
 
 Have you fallen behind, and worried about how the deductions are affecting your final grade? Ask the instructor about extra credit opportunities for your projects! 
 
 Extra credit opportunities will often involve creating new unit or system tests for the projects, using new techniques (such as lambda functions) in your projects, or using other third-party packages (such as StringTemplate) in your projects. 
 
-You must inquire on Piazza (may be private or anonymous) for extra credit opportunities to be created for different projects, but these opportunities will be opened up to any interested student. 
+You must inquire on Piazza (may be private or anonymous) for extra credit opportunities to be created for different projects, but these opportunities will be opened up to any interested student (even if you have already passed that project). 
 
-## Time Management
+# Time Management
 
 Learning how to manage your time for large projects is a **critical** skill for professional programmers and computer scientists. You should be spending 10 to 20 hours per week coding for this class to be successful. Keep in mind:
 
