@@ -113,11 +113,11 @@ The following are the policies specific to this course. The policies for this cl
  
 To receive a non-failing grade (D&ndash; or higher) for this course, students must meet the following minimum requirements:
 
-  - **Requirement 1:** Students must receive a C letter grade or higher on at least one exam (including retakes). See the [Exams](#exams) section for details.
+  - **Requirement 1:** Students must receive a C letter grade or higher on at least one exam (including retakes).
 
-  - **Requirement 2:** Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least one project by the withdraw deadline. See the [Project Checkpoints](#project-checkpoints) section for details.
+  - **Requirement 2:** Students must pass the functionality requirements for a minimum of 2 projects and the design requirements for at least 1 project by the withdraw deadline.
 
-  - **Requirement 3:** Students must pass the functionality and design requirements for a minimum of 3 projects by the end of the semester. See the [Project Code Reviews](#project-code-reviews) section for details.
+  - **Requirement 3:** Students must pass the functionality requirements for a minimum of 4 projects and the design requirements for at least 3 projects by the end of the semester. 
 
 Meeting the pass requirements does not guarantee a passing grade. See the [Grade Breakdown](#grade-breakdown) section for how the final grade will be calculated.
 
