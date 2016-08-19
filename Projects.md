@@ -46,7 +46,7 @@ Check the [[Schedule]] for the latest checkpoint deadlines. The grading for the 
 
 You do not automatically pass the project functionality when the tests are passing locally on your system. Your project functionality must be verified by an instructor or TA.
 
-*The process for this is TBA.*
+:construction: *The process for this is TBA.*
 
 <table><tbody><tr><td><div>
 :ballot_box_with_check: You <em>may</em> submit projects 1, 2, and 3 for functionality testing at the same time (although this is <em>NOT</em> recommended). This is only advantageous if you fall behind and are trying to make <strong>Requirement 2</strong> of the <a href="https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Syllabus#pass-requirements">Pass Requirements</a> in the syllabus. This is not true for code review, however. See below for details.
@@ -80,35 +80,31 @@ Students will receive a 100% if they pass the code review. Deductions are only m
   
 Otherwise, you may resubmit your project for code review as many times as it takes to perfect your code. 
 
-
-
-### Resubmission
-
-Pending
+:memo: You need to re-verify your project is passing the functionality tests before every code review! 
 
 ### Appointments
 
-*The process for signing up for code review appointments is TBA.*
+:construction: *The process for this is TBA.*
 
 ## Time Management
 
 Learning how to manage your time for large projects is a **critical** skill to learn to be a professional programmer and computer scientist. You should be spending 10 to 20 hours per week coding for this class to be successful. Keep in mind:
 
-  - If you miss a project checkpoint, you have **double the work** to complete before the next checkpoint. 
+  - If you miss a project checkpoint, you have **double the work** to complete before the next checkpoint.
 
     For example, if you miss the project 1 checkpoint, you now have to try and complete both project 1 and 2 before the next checkpoint to avoid compounding deductions.
 
-  - It takes approximately **2 weeks minimum** per project to pass (if you are a superstar).
+  - It takes approximately **2 weeks minimum** per project to pass (unlikely).
 
-    This assumes you can get your code verified and reviewed right away, and pass functionality and code review on the first try. This may not be the case! You may have to wait several days to have your project functionality verified, and several days more for a code review appointment. And most projects take at least 2 code reviews to pass.
+    This assumes you can get your code verified and reviewed right away, and pass functionality and code review on the first try. This is an unlikely scenario! You may have to wait several days to have your project functionality verified, and several days more for a code review appointment. And most projects take at least 2 code reviews to pass.
 
-  - It takes approximately **4 to 6 weeks on average** per project for certain projects.  
+  - It takes approximately **4 to 6 weeks on average** per project for certain projects to pass.
 
-    For some projects, you will need 1 to 2 weeks to work on project functionality, and 2 or more code reviews. If the changes are significant, resubmission could take a week or more each time. This is especially true for the first 2 projects, and the multithreading project. 
+    For some projects, you will need 1 to 2 weeks to work on project functionality, and 2 or more code reviews. If the changes are significant, resubmission could take a week or more each time. This is especially true for projects 1 (indexing), 2 (searching), and 4 (multithreading).
 
   - If you fall behind on homework, you fall behind on projects. 
 
-    The homework assignments are designed to be either useful for your project. Sometimes, you can use the classes you create for your homework directly in your project. Use lab time seriously so you can stay on top of these assignments.
+    The homework assignments are designed to be useful for your project (and prepare you for exams). You can often use the classes you create for your homework directly in your project.
 
   - Stay on top of code reviews and resubmissions! 
 
