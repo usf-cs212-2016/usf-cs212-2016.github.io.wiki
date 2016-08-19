@@ -53,4 +53,12 @@ The following items will not be graded, but you are highly encouraged to complet
 
     ...where `cs212` is your course folder, `workspace` is a subfolder for your Eclipse workspace, `libraries` is a subfolder for third-party libraries, and `github` is a subfolder for your CS 212 Github repositories.
 
-  - [ ] Customize your Eclipse workspace. Change the fonts, shortcuts, and layout to your liking!
+  - [ ] Customize your Eclipse workspace. For example:
+
+    - Change the fonts used in the editor ([reference](http://help.eclipse.org/neon/topic/org.eclipse.platform.doc.user/reference/ref-fonts.htm)). You can find several options on [Google Fonts](https://fonts.google.com/?category=Monospace). My favorites are [Source Code Pro](https://fonts.google.com/specimen/Source+Code+Pro) Light, [Anonymous Pro](https://fonts.google.com/specimen/Anonymous+Pro), and [Incosolata](https://fonts.google.com/specimen/Inconsolata). There are many fans of [Input](http://input.fontbureau.com/) as well.
+
+    - Customize the autocomplete code templates ([reference](http://help.eclipse.org/neon/topic/org.eclipse.jdt.doc.user/reference/preferences/java/editor/ref-preferences-templates.htm), [tutorial](http://www.ibm.com/developerworks/opensource/tutorials/os-eclipse-code-templates/), [examples](http://stackoverflow.com/questions/1028858/useful-eclipse-java-code-templates)). I usually create one for `printf` myself.
+
+    - Change your save actions ([reference](http://help.eclipse.org/neon/topic/org.eclipse.jdt.doc.user/reference/preferences/java/editor/ref-preferences-save-actions.htm), [tutorial](http://www.ibm.com/developerworks/library/os-eclipse-clean/)). I usually remove unused imports and fix indentation at least.
+
+    - Change the layout. I usually add the [Tasks view](http://help.eclipse.org/neon/topic/org.eclipse.platform.doc.user/reference/ref-31.htm), and move several of the other views around so I can navigate a little easier.
