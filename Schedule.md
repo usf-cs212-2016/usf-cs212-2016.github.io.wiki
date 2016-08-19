@@ -11,12 +11,12 @@
 <td width="33%">
 <sup>08/24 Wednesday</sup><br/>
 [[Course Syllabus|Syllabus]]<br/>
-Course Introduction
+[[Course Introduction]]
 </td>
 
 <td width="33%">
 <sup>08/26 Friday</sup><br/>
-Lab: Setup
+[[Lab: Setup]]
 </td>
 </tr>
 
