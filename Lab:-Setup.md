@@ -20,15 +20,15 @@ Please work on the following items in-class:
 
         **Make sure you fill out your full name in your profile.** If you fail to do this, you may not earn participation points because we cannot match your name to our records.
 
-    - [ ] Follow the [[Java and Eclipse Setup]] to setup your laptop or lab computer. *(Optional)*
-
 :clock11: **If you do not finish the above items in-class, they are due at 11:59pm tonight.** 
 
 ## Due Next Week
 
 Please work on the following items *if you have time* in-class:
 
-  - [ ] Pending
+  - [ ] Follow the [[Java and Eclipse Setup]] to setup your laptop or lab computer. *(Optional)*
+
+  - [ ] Watch the [Java Basics](https://www.youtube.com/playlist?list=PLm6V-0HXZmF2ABbB7JPUiSvFGqzB9-Znu) videos if you want a quick refresher on Java syntax. *(Optional)*
 
 :clock11: **If you do not finish the above items in-class, they are due at 11:59pm next Friday.** 
 
