@@ -119,7 +119,7 @@ There will be two exams. The exams are *not* comprehensive. Each exam will have 
 
 Instead of a final exam, students will have a final project graded during finals week. A signup sheet will be posted towards the end of the semester. If you have travel plans during finals week, please confirm your travel dates first with the instructor.
 
-**Students must receive a passing letter grade on at least one exam (including retakes).** See the [Pass Requirements](#pass-requirements) for more.
+**Students must receive a C letter grade or higher on at least one exam (including retakes).** See the [Pass Requirements](#pass-requirements) for more.
 
 ### Homework
 
@@ -146,7 +146,7 @@ The following are the policies specific to this course. The policies for this cl
  
 To receive a non-failing grade (D&ndash; or higher) for this course, students must meet the following minimum requirements:
 
-  - **Requirement 1:** Students must receive a passing letter grade on at least one exam (including retakes). See the [Exams](#exams) section for details.
+  - **Requirement 1:** Students must receive a C letter grade or higher on at least one exam (including retakes). See the [Exams](#exams) section for details.
 
   - **Requirement 2:** Students must pass the functionality requirements for a minimum of 2 projects by the withdraw deadline. See the [Project Checkpoints](#project-checkpoints) section for details.
 
