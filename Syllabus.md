@@ -100,11 +100,11 @@ Students will receive a 100% if they pass the code review within 2 submissions a
 
   - Receive +5% extra credit if you pass the first code review within a week of passing the project functionality.
   
-  - Receive --5% deduction if the projects are resubmitted without addressing the comments.
+  - Receive –5% deduction if the projects are resubmitted without addressing the comments.
   
-  - Receive --5% deduction if the projects are resubmitted without passing the functionality tests first.
+  - Receive –5% deduction if the projects are resubmitted without passing the functionality tests first.
   
-  - Receive --5% deduction if more than 2 weeks passes between resubmissions. 
+  - Receive –5% deduction if more than 2 weeks passes between resubmissions. 
 
 **Students must pass the design requirements for a minimum of 3 projects by the end of the semester.** See the [Pass Requirements](#pass-requirements) for more.
 
@@ -127,8 +127,8 @@ Homework assignments are assigned on a weekly basis and due the following week. 
 
 Homework will receive a late deduction if submitted after the deadline as follows:
 
-- --15% deduction for homework submitted 15 minutes to 24 hours after the deadline
-- --30% deduction for homework submitted 24 hours to 48 hours after the deadline
+- –15% deduction for homework submitted 15 minutes to 24 hours after the deadline
+- –30% deduction for homework submitted 24 hours to 48 hours after the deadline
 
 :alarm_clock: *Homework submitted over 48 hours after the deadline will not be graded.*
 
@@ -312,7 +312,7 @@ All students at the University of San Francisco are subject to several [Universi
 
 ### Academic Integrity 
 
-As a Jesuit institution committed to *cura personalis*---the care and education of the whole person---USF has an obligation to embody and foster the values of honesty and integrity. USF upholds the standards of honesty and integrity from all members of the academic community. 
+As a Jesuit institution committed to *cura personalis*&mdash;the care and education of the whole person&mdash;USF has an obligation to embody and foster the values of honesty and integrity. USF upholds the standards of honesty and integrity from all members of the academic community. 
 
 All students are expected to know and adhere to the University's [Academic Honor Code](https://myusf.usfca.edu/academic-integrity/honor-code). The policy includes standards of "honesty and integrity" that cover cheating, plagiarism, and academic fraud. This includes the use of unauthorized materials, participating in unauthorized collaboration, copying without attribution work from the web or elsewhere, sharing your work without authorization on the web or elsewhere, and in any way representing the work of others as one's own.
 
