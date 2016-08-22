@@ -1,2 +1,7 @@
-[[Project Euler]]
-[[Java and Eclipse Setup]]
+## Code Walkthroughs
+
+- [Project Euler Demos](https://github.com/usf-cs212-2016/lectures/tree/master/Project%20Euler)
+
+## Lecture Material
+
+- [[Java and Eclipse Setup]]
