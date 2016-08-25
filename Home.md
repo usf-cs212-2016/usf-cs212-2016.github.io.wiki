@@ -11,14 +11,14 @@ This wiki contains course resources such as the [[syllabus|Syllabus]], [[course 
 <tr valign="top"><th width="17%">Monday</th><th width="17%">Tuesday</th><th width="32%" colspan="2">Wednesday</th><th width="17%">Thursday</th><th width="17%">Friday</th></tr>
 </thead>
 <tbody>
-<tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>10:00 &ndash; 11:00am</sub><br>Ethan</td><td></td></tr>
-<tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>12:00 &ndash; 1:00pm</sub><br>Ethan</td><td></td></tr>
+<tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>10:00 &ndash; 11:00a</sub><br>Ethan</td><td></td></tr>
+<tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>12:00 &ndash; 1:00p</sub><br>Ethan</td><td></td></tr>
 
-<tr valign="top"><td><sub>1:00 &ndash; 2:05pm</sub><br>Section 2</td><td></td><td><sub>1:00 &ndash; 2:05pm</sub><br>Section 2</td><td rowspan="2"><sub>1:00 &ndash; 3:00pm</sub><br>Jump</td><td></td><td><sub>1:00 &ndash; 2:05pm</sub><br>Section 2</td></tr>
+<tr valign="top"><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td><td></td><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td><td rowspan="2"><sub>1:00 &ndash; 3:00p</sub><br>Jump</td><td></td><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td></tr>
 
-<tr valign="top"><td><sub>2:15 &ndash; 3:15pm</sub><br>Sophie</td><td></td><td></td><td><sub>2:15 &ndash; 3:15pm</sub><br>Sophie</td><td><sub>2:15 &ndash; 3:15pm</sub><br>Sophie</td></tr>
+<tr valign="top"><td><sub>2:15 &ndash; 3:15p</sub><br>Sophie</td><td></td><td></td><td><sub>2:15 &ndash; 3:15p</sub><br>Sophie</td><td><sub>2:15 &ndash; 3:15p</sub><br>Sophie</td></tr>
 
-<tr valign="top"><td><sub>3:30 &ndash; 4:35pm</sub><br>Section 1</td><td></td><td colspan="2"><sub>3:30 &ndash; 4:35pm</sub><br>Section 1</td><td></td><td><sub>3:30 &ndash; 4:35pm</sub><br>Section 1</td></tr>
+<tr valign="top"><td><sub>3:30 &ndash; 4:35p</sub><br>Section 1</td><td></td><td colspan="2"><sub>3:30 &ndash; 4:35p</sub><br>Section 1</td><td></td><td><sub>3:30 &ndash; 4:35p</sub><br>Section 1</td></tr>
 </tbody>
 </table>
 
