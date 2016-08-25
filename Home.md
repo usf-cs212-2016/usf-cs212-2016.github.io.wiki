@@ -8,10 +8,10 @@ This wiki contains course resources such as the [[syllabus|Syllabus]], [[course 
 
 <table width="100%">
 <thead>
-<tr valign="top"><th width="17%">Monday</th><th width="17%">Tuesday</th><th width="32%" colspan="2">Wednesday</th><th width="17%">Thursday</th><th width="17%">Friday</th></tr>
+<tr valign="top"><th width="17%">Monday</th><th width="16%">Tuesday</th><th width="32%" colspan="2">Wednesday</th><th width="18%">Thursday</th><th width="17%">Friday</th></tr>
 </thead>
 <tbody>
-<tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>10:00 &ndash; 11:00a</sub><br>Ethan</td><td></td></tr>
+<tr valign="top"><td></td><td></td><td colspan="2"></td><td nowrap><sub>10:00 &ndash; 11:00a</sub><br>Ethan</td><td></td></tr>
 <tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>12:00 &ndash; 1:00p</sub><br>Ethan</td><td></td></tr>
 
 <tr valign="top"><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td><td></td><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td><td rowspan="2"><sub>1:00 &ndash; 3:00p</sub><br>Jump</td><td></td><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td></tr>
