@@ -12,7 +12,7 @@ This wiki contains course resources such as the [[syllabus|Syllabus]], [[course 
 </thead>
 <tbody>
 <tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>10:00 &ndash; 11:00a</sub><br>Ethan</td><td></td></tr>
-<tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>12:00 &ndash; 01:00p</sub><br>Ethan</td><td></td></tr>
+<tr valign="top"><td></td><td></td><td colspan="2"></td><td><sub>12:00 &ndash; 1:00p</sub><br>Ethan</td><td></td></tr>
 
 <tr valign="top"><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td><td></td><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td><td rowspan="2"><sub>1:00 &ndash; 3:00p</sub><br>Jump</td><td></td><td><sub>1:00 &ndash; 2:05p</sub><br>Section 2</td></tr>
 
