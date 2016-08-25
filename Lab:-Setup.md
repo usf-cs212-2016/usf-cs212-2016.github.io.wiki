@@ -14,6 +14,8 @@ Please work on the following items in-class:
 
   - Log into [Canvas](https://usfca.instructure.com/courses/1563227) in a browser and complete the following:
 
+    - [ ] Click on the "[Assignments](https://usfca.instructure.com/courses/1563227/assignments)" link and the "[Semester Start Survey](https://usfca.instructure.com/courses/1563227/quizzes/2304046)" assignment. Fill out the survey to earn 5 participation points.
+
     - [ ] Click on the "[Assignments](https://usfca.instructure.com/courses/1563227/assignments)" link and the "[Github Account](https://usfca.instructure.com/courses/1563227/assignments/6605818)" assignment. Enter your Github profile link to earn 5 participation points.
 
     - [ ] Click on the "[Piazza](https://usfca.instructure.com/courses/1563227/external_tools/111476)" link. Follow the steps to access the course discussion board. Then, read and vote in the post titled "Piazza Policy" to earn 5 participation points.
