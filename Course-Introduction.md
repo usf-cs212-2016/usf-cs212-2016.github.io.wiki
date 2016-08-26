@@ -5,4 +5,4 @@
 ## Lecture Material
 
 - [[Java and Eclipse Setup]]
-- [[Importing Eclipse Projects from Git]]
+- [[Importing Eclipse Projects from Github]]
