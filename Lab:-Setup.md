@@ -28,9 +28,11 @@ Please work on the following items in-class:
 
 Please work on the following items *if you have time* in-class:
 
-  - [ ] Follow the [[Java and Eclipse Setup]] and [[Importing Eclipse Projects from Github]] to setup your laptop or lab computer. *(Optional)*
+  - [ ] Follow the [[Java and Eclipse Setup]] and [[Importing Eclipse Projects from Github]] to setup your laptop or lab computer.
 
   - [ ] Watch the [Java Basics](https://www.youtube.com/playlist?list=PLm6V-0HXZmF2ABbB7JPUiSvFGqzB9-Znu) videos if you want a quick refresher on Java syntax. *(Optional)*
+
+  - [ ] Check out the [Github Guides](https://guides.github.com/) if you are unfamiliar with `git` and Github. *(Optional)*
 
 :clock11: **If you do not finish the above items in-class, they are due at 11:59pm next Friday.** 
 
