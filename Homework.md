@@ -18,11 +18,17 @@
 
 ## Homework Setup
 
-Pending
+1. **One-Time Setup:** You need to setup your SSH keys on your local system, the lab systems, and GitHub. See the [[Setting Up SSH Keys]] guide for detailed steps. You only need to do this once.
+
+2. **Setup Repository:** Click the Github Classroom invitation link in the `README.md` file in the homework template. This will automatically setup a private Github submission repository for you in the `usf-cs212-2016` organization. Only you, the TAs, and the instructor will have access.
+
+3. **Import into Eclipse:** Use "Import Projects from Git" to import the template files into Eclipse. See the [[Import Projects from GitHub]] guide for detailed steps. If you follow these steps, then you will be able to commit and push your homework solution directly from Eclipse.
 
 ## Homework Testing
 
-Pending
+1. **Local Testing:** Pending
+
+2. **Remote Testing:** Pending
 
 ## Homework Submission
 
