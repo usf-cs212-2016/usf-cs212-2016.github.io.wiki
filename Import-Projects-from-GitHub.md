@@ -34,4 +34,13 @@ Follow these steps to import an Eclipse project from your Github repository. The
 
 ## Troubleshooting
 
-Pending
+1. If you notice several errors (similar to below), it is likely something isn't quite right with the build path setup for your Eclipse project. This happens when your setup is different from expected (either you have a different version of Eclipse, Java, or named your third-party libraries differently).
+
+  ![](https://usf-cs212-2016.github.io/images/build-path-errors.png)
+
+2. To fix this, right-click your project folder and select "Build Path" and "Configure Build Path" from the menus. On the following window, click the "Libraries" tab. Remove everything that has a red "x" icon or is listed as "unbound" in the label.
+
+  ![](https://usf-cs212-2016.github.io/images/unbound-libraries.png)
+
+3. Now, we have to re-add the necessary libraries. PENDING.
+
