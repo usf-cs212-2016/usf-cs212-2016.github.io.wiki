@@ -12,9 +12,9 @@ Follow these steps to import an Eclipse project from your Github repository. The
 
 3. Select "Clone URI" and click the "Next" button. Copy the SSH link into the "URI" field. 
 
-  ![](https://usf-cs212-2016.github.io/images/clone-git-repository.png)
+  *The remaining fields will auto-populate based on your URI!* You do not need to change anything else. Keep in mind your values may differ from the image below.
 
-  The remaining fields should auto-populate---you should not need to fill anything else in. Keep in mind your values may differ from the image above.
+  ![](https://usf-cs212-2016.github.io/images/clone-git-repository.png)
 
 4. Make sure the "master" branch is selected and click the "Next" button.
 
@@ -42,5 +42,19 @@ Follow these steps to import an Eclipse project from your Github repository. The
 
   ![](https://usf-cs212-2016.github.io/images/unbound-libraries.png)
 
-3. Now, we have to re-add the necessary libraries. PENDING.
+3. Now, we have to re-add the necessary libraries. Click the "Add Library..." button and follow these steps:
+
+  ![](https://usf-cs212-2016.github.io/images/add-library.png)
+
+  - Select "JRE System Library" to re-add Java 8 (if necessary). I recommend you select "Workspace default JRE" unless the default is NOT Java 8. 
+
+  ![](https://usf-cs212-2016.github.io/images/jre-system-library.png)
+
+  - Select "JUnit" to re-add JUnit 4 (if necessary). Make sure "JUnit 4" is selected in the dropdown, **not** JUnit 3.
+
+  ![](https://usf-cs212-2016.github.io/images/junit-library.png)
+
+  - Select "User Library" to add a third-party user library (if necessary). This could be log4j2, StringTemplate, Apache Commons, etc. depending on the assignment. See [[Third-Party Libraries]] for more details on how to set those up. 
+
+4. Click "Apply" and "OK" when done. You should see all of the scary red icons disappear. If not, ask on Piazza or during office hours for help!
 
