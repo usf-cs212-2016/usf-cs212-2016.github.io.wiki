@@ -1,0 +1,60 @@
+You will be accessing your Github repositories and CS lab computers for this course *frequently*. It will save you a lot of time to setup your SSH keys to avoid having to enter a username and password each time.
+
+<table><tbody><tr><td>
+:information_source: SSH passwordless login uses public key authentication instead of passwords. The "hard-to-guess secret" is not your password, but a <b>private key</b> stored on your laptop (which you should <i>never</i> share anywhere). You enter your <b>public key</b> as "authorized" everywhere you want to login without a password. When you login, some public key authentication magic is done to compare the public and private keys to verify you are who you claim.
+</td></tr></tbody></table>
+
+## Initial Setup
+
+You will be accessing three systems in this guide:
+
+1. **Github:** You will authorize both your own system and the CS lab systems to use passwordless login over SSH in your Github profile. Login to <https://github.com> and open up the [SSH and GPG keys](https://github.com/settings/keys) settings page.
+
+2. **CS Labs:** You will generate SSH keys on the CS lab systems so they can access your Github repositories without a username and password. You need to SSH into a lab computer to do this (any lab computer will do). 
+
+  In case you have forgotten how to do this, you can follow the [CS Tutoring Center](http://tutoringcenter.cs.usfca.edu/resources/logging-in-remotely.html) guide on logging in remotely. The TAs and CS Tutors can help you as well.
+
+3. **Your System:** You will generate SSH keys on your system as well. If you are on Mac or Linux, open a Terminal window. If you are using Windows instead, follow these steps for [public keys for SSH authentication](https://the.earth.li/~sgtatham/putty/0.67/htmldoc/Chapter8.html#pubkey) in Putty instead.
+
+Once you are logged into all of these systems, you can follow the steps below.
+
+## Generate SSH Keys
+
+You need to generate SSH keys on both **your system** and on a **CS Lab computer**. The steps are roughly the same:
+
+1. First, [check for existing SSH keys](https://help.github.com/articles/checking-for-existing-ssh-keys/). If you have keys already, skip the next step.
+
+  Please note that if you have a `github_rsa` and `github_rsa.pub` keys (or similar), you still need to generate new ones. Those keys are used by the GitHub Desktop app only.
+
+2. If you do not have any keys, [generate a new SSH key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). You will need the output of the `*.pub` key you create on both your systems later.
+
+## Authorize Your System on CS Labs
+
+These steps will let you login to CS Labs without a password:
+
+1. On **your system**, copy the contents of the `*.pub` key you generated. For example, you can enter the following in a Terminal window on Linux and Mac:
+
+   ```cat ~/.ssh/id_rsa.pub``` 
+
+  This should output the contents of the `id_rsa.pub` key for you to copy.
+
+2. On a **CS Lab computer**, open the file `~/.ssh/authorized_keys` and paste in the public key from your system on its own line. If this file does not exist, you can create it. For example, you can use the command: 
+
+  ```nano ~/.ssh/authorized_keys```
+
+  To open this file in the `nano` text editor. Paste the key you copied, save, and exit.
+
+3. **But wait, there's more!** This will let you login to `stargate.cs.usfca.edu` remotely from your system, but then you need to login from stargate to a lab computer as well. For this, you will repeat this process using the SSH key you generated on the lab computers:
+
+  a. On a **CS Lab computer**, copy the contents of the `*.pub` key you created.
+  b. On a **CS Lab computer**, open the file `~/.ssh/authorized_keys` and paste in the public key from the CS lab computer on its own line. *(Yes, this is a bit circular, but go with the flow!)*
+
+To test your setup, log out of the CS lab computer (and stargate if necessary). Then, try to login again without specifying a password.
+
+## Your System &harr; Github
+
+Pending
+
+## CS Labs &harr; Github
+
+Pending
