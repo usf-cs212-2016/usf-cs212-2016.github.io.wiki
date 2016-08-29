@@ -8,7 +8,7 @@ Follow these steps to import an Eclipse project from your Github repository. The
 
 2. In Eclipse, select "Import..." from the "File" menu. Select "Projects from Git" in the dialog window and click the "Next" button.
 
-  Pending
+  ![](https://usf-cs212-2016.github.io/images/import-project.png)
 
 3. Select "Clone URI" and click the "Next" button. Copy the SSH link into the "URI" field. 
 
@@ -24,7 +24,11 @@ Follow these steps to import an Eclipse project from your Github repository. The
 
 6. Make sure "Import existing Eclipse projects" is selected and click the "Next" button.
 
+  ![](https://usf-cs212-2016.github.io/images/import-existing-project.png)
+
 7. Make sure the projects you wish to import is selected and click the "Finish" button.
+
+  ![](https://usf-cs212-2016.github.io/images/import-projects-finish.png)
 
 8. Double-check the project setup and try running the code. If you see errors, use the troubleshooting steps below. Otherwise, your project is ready!
 
