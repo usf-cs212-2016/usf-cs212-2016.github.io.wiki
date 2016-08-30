@@ -70,7 +70,17 @@ Now, after you login to stargate without a password, you should be able to SSH i
 
 ## Authorize Your System on Github
 
-Pending
+Now, you should authorize :computer: your system on :octocat: Github. You will need to copy the contents of your public key as a "New SSH Key" at <https://github.com/settings/keys> on Github. 
+
+An easy way to copy the contents of your public key is to run the following command in a Terminal window:
+
+```
+cat ~/.ssh/id_rsa.pub
+```
+
+Replace `id_rsa.pub` with the name of your public key if it is different. Then, you can select the output with your mouse and copy/paste it into Github. Here is what the Github entry looks like:
+
+![](https://usf-cs212-2016.github.io/images/github-ssh-key-entry.png)
 
 ## Authorize CS Labs on Github
 
