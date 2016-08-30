@@ -82,6 +82,9 @@ Replace `id_rsa.pub` with the name of your public key if it is different. Then, 
 
 ![](https://usf-cs212-2016.github.io/images/github-ssh-key-entry.png)
 
+You can follow [these steps](https://help.github.com/articles/testing-your-ssh-connection/) to test that you are able to SSH from :computer: your system to :octocat: Github without any issues.
+
 ## Authorize CS Labs on Github
 
-Pending
+You also need to repeat the above steps to authorize the :school: CS lab computers to access your Github repositories as well. The steps are exactly the same, except you are copying the `id_rsa.pub` (or other public key file) that is on `stargate.cs.usfca.edu` instead of the one that is on your system.
+
