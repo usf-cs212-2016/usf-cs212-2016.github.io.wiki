@@ -20,52 +20,55 @@ Once you are logged into all of these systems, you can follow the steps below.
 
 ## Generate SSH Keys
 
-You need to generate SSH keys on both **your system** and on a **CS Lab computer**. The steps are roughly the same:
+You need to generate SSH keys on both **your system** and on a **CS lab computer**. The steps are roughly the same:
 
 1. First, [check for existing SSH keys](https://help.github.com/articles/checking-for-existing-ssh-keys/). If you have keys already, skip the next step.
 
   Please note that if you have a `github_rsa` and `github_rsa.pub` keys (or similar), you still need to generate new ones. Those keys are used by the GitHub Desktop app only.
 
-2. If you do not have any keys, [generate a new SSH key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). You will need the output of the `*.pub` key you create on both your systems later.
+2. If you do not have any keys, [generate a new SSH key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). You will need the output of the `*.pub` key you create on both systems later.
 
 ## Authorize Your System on CS Labs
 
-These steps will let you login to CS Labs without a password:
+In a Terminal window on your Mac or Linux system, change to the directory with your SSH keys. Make sure your public key is listed there. You *should* be able to use these commands:
 
-1. On **your system**, copy the contents of the `*.pub` key you generated. For example, you can enter the following in a Terminal window on Linux and Mac:
+```
+cd ~/.ssh/
+ls
+```
 
-   ```cat ~/.ssh/id_rsa.pub``` 
+Next, you need to let `stargate.cs.usfca.edu` know your public key is authorized. You do this by copying the contents of your public key to the `authorized_keys` file in the `.ssh` directory. You *should* be able to use these commands to do this in one step:
 
-  This should output the contents of the `id_rsa.pub` key for you to copy.
+```
+cat [keyname].pub | ssh [username]@stargate.cs.usfca.edu "cat >> ~/.ssh/authorized_keys"
+```
 
-2. On a **CS Lab computer**, open the file `~/.ssh/authorized_keys` and paste in the public key from your system on its own line. If this file does not exist, you can create it. For example, you can use the command: 
+Replace `[username]` with your CS username and `[keyname]` with the name of your public key. This is usually `id_rsa.pub` but the exact name depends on how you generated your keys. Here is an example:
 
-  ```nano ~/.ssh/authorized_keys```
+![](https://usf-cs212-2016.github.io/images/example-system-to-lab-keys.png)
 
-  To open this file in the `nano` text editor. Paste the key you copied, save, and exit.
-
-To test your setup, log out of the CS lab computer (and stargate if necessary). Then, try to login again without specifying a password.
+To test your setup, try to SSH into stargate without your password. It should just work!
 
 ## Authorize Stargate on CS Labs
 
-**But wait, there's more!** The steps above will let you login to `stargate.cs.usfca.edu` remotely from your system, but then you need to login from stargate to a lab computer as well. For this, you will repeat this process using the SSH key you generated on the lab computers:
+The steps above will let you login to `stargate.cs.usfca.edu` remotely from your system, but then you need to login from stargate to a lab computer as well. 
 
-1. On a **CS Lab computer**, copy the contents of the `*.pub` key you created.
+To start, SSH in to `stargate.cs.usfca.edu` and then SSH into any CS lab computer. If you are not asked for a password when you SSH into a CS lab computer, you can skip these steps.
 
-2. On a **CS Lab computer**, open the file `~/.ssh/authorized_keys` and paste in the public key from the CS lab computer on its own line. Since this is on one system, you can actually do something like:
+On a CS lab computer, copy the contents of your `*.pub` key into the `authorized_keys` file on its own line. Since this is on one system, you *should* be able to use this commands:
 
-  ```cat id_rsa.pub >> authorized_keys```
+```cat id_rsa.pub >> authorized_keys```
 
-  Here is an example of that output, for a pre-existing key:
+Here is an example of that output, for a pre-existing key:
 
-  ![](https://usf-cs212-2016.github.io/images/example-lab-computer-keys.png)
+![](https://usf-cs212-2016.github.io/images/example-lab-computer-keys.png)
 
 Now, after you login to stargate without a password, you should be able to SSH into a lab computer without a password as well.
 
-## Your System &harr; Github
+## Authorize Your System on Github
 
 Pending
 
-## CS Labs &harr; Github
+## Authorize CS Labs on Github
 
 Pending
