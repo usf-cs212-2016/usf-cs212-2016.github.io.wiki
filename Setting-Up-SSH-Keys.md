@@ -4,6 +4,20 @@ You will be accessing your Github repositories and CS lab computers for this cou
 :key: SSH passwordless login uses public key authentication instead of passwords. The "hard-to-guess secret" is not your password, but a <b>private key</b> stored on your laptop (which you should <i>never</i> share anywhere). You enter your <b>public key</b> as "authorized" everywhere you want to login without a password. When you login, some public key authentication magic is done to compare the public and private keys to verify you are authorized to access the system.
 </td></tr></tbody></table>
 
+## Overview
+
+These steps look complicated, but they can be summarized as:
+
+1. Generate SSH keys on your local system. 
+  1. Authorize your local system to access the CS lab computers.
+  2. Authorize your local system to access your Github repositories.
+
+2. Generate SSH keys on the CS lab systems.
+  1. Authorize the CS lab systems to access other CS lab systems.
+  2. Authorize the CS lab systems to access your Github repositories.
+
+If you run into any issues, stop by the [CS Tutoring Center]() or [office hours]() for help or post on [Piazza](). We'll help you out, and once you are setup you do not need to change it for the entire semester.
+
 ## Initial Setup
 
 You will be accessing three systems in this guide:
