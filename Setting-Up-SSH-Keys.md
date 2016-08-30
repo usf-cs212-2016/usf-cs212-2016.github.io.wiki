@@ -44,12 +44,23 @@ These steps will let you login to CS Labs without a password:
 
   To open this file in the `nano` text editor. Paste the key you copied, save, and exit.
 
-3. **But wait, there's more!** This will let you login to `stargate.cs.usfca.edu` remotely from your system, but then you need to login from stargate to a lab computer as well. For this, you will repeat this process using the SSH key you generated on the lab computers:
-
-  a. On a **CS Lab computer**, copy the contents of the `*.pub` key you created.
-  b. On a **CS Lab computer**, open the file `~/.ssh/authorized_keys` and paste in the public key from the CS lab computer on its own line. *(Yes, this is a bit circular, but go with the flow!)*
-
 To test your setup, log out of the CS lab computer (and stargate if necessary). Then, try to login again without specifying a password.
+
+## Authorize Stargate on CS Labs
+
+**But wait, there's more!** The steps above will let you login to `stargate.cs.usfca.edu` remotely from your system, but then you need to login from stargate to a lab computer as well. For this, you will repeat this process using the SSH key you generated on the lab computers:
+
+1. On a **CS Lab computer**, copy the contents of the `*.pub` key you created.
+
+2. On a **CS Lab computer**, open the file `~/.ssh/authorized_keys` and paste in the public key from the CS lab computer on its own line. Since this is on one system, you can actually do something like:
+
+  ```cat id_rsa.pub >> authorized_keys```
+
+  Here is an example of that output, for a pre-existing key:
+
+  ![](https://usf-cs212-2016.github.io/images/example-lab-computer-keys.png)
+
+Now, after you login to stargate without a password, you should be able to SSH into a lab computer without a password as well.
 
 ## Your System &harr; Github
 
