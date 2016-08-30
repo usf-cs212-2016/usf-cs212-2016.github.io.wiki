@@ -1,5 +1,7 @@
 ## Code Walkthroughs
 
+- [Data Structures Demos](https://github.com/usf-cs212-2016/lectures/tree/master/Data%20Structures)
+
 ## Lecture Material
 
 - [Data Structures: Basic Types](https://drive.google.com/open?id=0BxYofk0iB_upQThpbGphTXlTTEk)
