@@ -1,26 +1,26 @@
 You will be accessing your Github repositories and CS lab computers for this course *frequently*. It will save you a lot of time to setup your SSH keys to avoid having to enter a username and password each time.
 
 <table><tbody><tr><td>
-:information_source: SSH passwordless login uses public key authentication instead of passwords. The "hard-to-guess secret" is not your password, but a <b>private key</b> stored on your laptop (which you should <i>never</i> share anywhere). You enter your <b>public key</b> as "authorized" everywhere you want to login without a password. When you login, some public key authentication magic is done to compare the public and private keys to verify you are who you claim.
+:key: SSH passwordless login uses public key authentication instead of passwords. The "hard-to-guess secret" is not your password, but a <b>private key</b> stored on your laptop (which you should <i>never</i> share anywhere). You enter your <b>public key</b> as "authorized" everywhere you want to login without a password. When you login, some public key authentication magic is done to compare the public and private keys to verify you are authorized to access the system.
 </td></tr></tbody></table>
 
 ## Initial Setup
 
 You will be accessing three systems in this guide:
 
-1. **Github:** You will authorize both your own system and the CS lab systems to use passwordless login over SSH in your Github profile. Login to <https://github.com> and open up the [SSH and GPG keys](https://github.com/settings/keys) settings page.
+1. :octocat: **Github:** You will authorize both your own system and the CS lab systems to use passwordless login over SSH in your Github profile. Login to <https://github.com> and open up the [SSH and GPG keys](https://github.com/settings/keys) settings page.
 
-2. **CS Labs:** You will generate SSH keys on the CS lab systems so they can access your Github repositories without a username and password. You need to SSH into a lab computer to do this (any lab computer will do). 
+2. :school: **CS Labs:** You will generate SSH keys on the CS lab systems so they can access your Github repositories without a username and password. You need to SSH into a lab computer to do this (any lab computer will do). 
 
   In case you have forgotten how to do this, you can follow the [CS Tutoring Center](http://tutoringcenter.cs.usfca.edu/resources/logging-in-remotely.html) guide on logging in remotely. The TAs and CS Tutors can help you as well.
 
-3. **Your System:** You will generate SSH keys on your system as well. If you are on Mac or Linux, open a Terminal window. If you are using Windows instead, follow these steps for [public keys for SSH authentication](https://the.earth.li/~sgtatham/putty/0.67/htmldoc/Chapter8.html#pubkey) in Putty instead.
+3. :computer: **Your System:** You will generate SSH keys on your system as well. If you are on Mac or Linux, open a Terminal window. If you are using Windows instead, follow these steps for [public keys for SSH authentication](https://the.earth.li/~sgtatham/putty/0.67/htmldoc/Chapter8.html#pubkey) in Putty instead.
 
 Once you are logged into all of these systems, you can follow the steps below.
 
 ## Generate SSH Keys
 
-You need to generate SSH keys on both **your system** and on a **CS lab computer**. The steps are roughly the same:
+You need to generate SSH keys on both :computer: **your system** and on a :school: **CS lab computer**. The steps are roughly the same:
 
 1. First, [check for existing SSH keys](https://help.github.com/articles/checking-for-existing-ssh-keys/). If you have keys already, skip the next step.
 
@@ -30,7 +30,7 @@ You need to generate SSH keys on both **your system** and on a **CS lab computer
 
 ## Authorize Your System on CS Labs
 
-In a Terminal window on your Mac or Linux system, change to the directory with your SSH keys. Make sure your public key is listed there. You *should* be able to use these commands:
+In a Terminal window on :computer: your system (Mac or Linux), change to the directory with your SSH keys. Make sure your public key is listed there. You *should* be able to use these commands:
 
 ```
 cd ~/.ssh/
@@ -47,17 +47,20 @@ Replace `[username]` with your CS username and `[keyname]` with the name of your
 
 ![](https://usf-cs212-2016.github.io/images/example-system-to-lab-keys.png)
 
-To test your setup, try to SSH into stargate without your password. It should just work!
+To test your setup, try to SSH into stargate without your password.
 
 ## Authorize Stargate on CS Labs
 
 The steps above will let you login to `stargate.cs.usfca.edu` remotely from your system, but then you need to login from stargate to a lab computer as well. 
 
-To start, SSH in to `stargate.cs.usfca.edu` and then SSH into any CS lab computer. If you are not asked for a password when you SSH into a CS lab computer, you can skip these steps.
+To start, SSH in to `stargate.cs.usfca.edu` and then SSH into any :school: CS lab computer. If you are not asked for a password when you SSH into a CS lab computer, you can skip these steps.
 
-On a CS lab computer, copy the contents of your `*.pub` key into the `authorized_keys` file on its own line. Since this is on one system, you *should* be able to use this commands:
+On a :school: CS lab computer, copy the contents of your `*.pub` key into the `authorized_keys` file on its own line. Since this is a copy between two local files, you *should* be able to use this command:
 
-```cat id_rsa.pub >> authorized_keys```
+```
+cd ~/.ssh/
+cat id_rsa.pub >> authorized_keys
+```
 
 Here is an example of that output, for a pre-existing key:
 
