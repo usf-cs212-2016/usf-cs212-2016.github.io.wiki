@@ -4,13 +4,42 @@ This guide will help you setup your projects for the first time. You should not 
 
 Pending
 
-## Local Testing
+### Importing the `SearchEngine` Project
 
 Pending
+
+### Importing the `SearchEngineTests` Project
+
+Pending
+
+### Verifying Environment
+
+You will need to make sure both the `SearchEngine` and `SearchEngineTests` projects are open in Eclipse, and that the `SearchEngine` project is part of the build path for the `SearchEngineTests` project:
+
+![](https://usf-cs212-2016.github.io/images/project-build-path.png)
+
+If so, then you should be able to run the project tests locally (see below).
+
+## Local Testing
+
+Projects 1 through 4 have associated JUnit test suites available in the `SearchEngineTests` project in Eclipse. For example, Project 1 will be tested using the test suite in `Project1Test.java` when we verify you have met the functionality requirements.
+
+However, while debugging your projects, you should *NOT* run these test suites. Instead, focus on the test classes specific to that project first. For each project, those are:
+
+- **Project 1:** `IndexTest.java`
+- **Project 2:** `SearchTest.java`
+- **Project 3:** `CrawlTest.java`
+- **Project 4:** `ThreadTest.java` and then `StressTest.java` (only if you are passing `ThreadTest.java`)
+
+Within those test classes are inner classes. The great thing about JUnit is you can run all of the tests in the class, all of the tests within an inner class, or an individual test. For example, in `IndexTest.java` you can right-click the inner class name `ArgumentTest` and choose to run just those JUnit tests or right-click the test name `testNoArguments()` to run that test only.
+
+If you are failing any of the tests, focus on the first failing test in the file. You should only run that first test when debugging. Fixing that test *might* fix the other failing tests later in the file!
 
 ## Remote Testing
 
-Pending
+You should not try to remotely test your code until you are passing all of the associated tests locally. To remotely test your code, you should:
+
+- Pending
 
 ## Debugging Tests
 
