@@ -2,7 +2,9 @@ This guide will help you setup your projects for the first time. This assumes yo
 
 ## Eclipse Projects
 
-Pending
+You must setup two Eclipse projects: `SearchEngine` for your project solution/submission, and `SearchEngineTests` for all of the project verification tests. 
+
+The projects are separated because you can push and pull (read and write) to your submission repository but only pull (read) from the test repository, and this allows us to only clone your project code (and not the giant output files) when we are verifying your projects.
 
 ### Importing the `SearchEngine` Project
 
@@ -20,11 +22,21 @@ Replace `username` with your Github username. Then, use the "Import Projects fro
 
 ![](https://usf-cs212-2016.github.io/images/import-project.png)
 
-When complete, you should see the project `SearchEngine` in the Java perspective of Eclipse.
+When complete, you should see the project `SearchEngine` in the Java perspective of Eclipse. There will be only a single `Driver` class with a boiler-plate `main(String[])` method. You may modify this class as necessary according to your project design.
+
+To make sure everything is setup correctly, try making a superficial change to the `Driver` class and commit and push your changes to Github. You should see those changes when you view your code on Github.
 
 ### Importing the `SearchEngineTests` Project
 
-Pending
+After you have imported the `SearchEngine` project, then you should import the `SearchEngineTests` project. Please do not do this out of order!
+
+For this, use the "Import Projects from Git" feature again with the following clone URL:
+
+```
+git@github.com:usf-cs212-2016/project-tests.git
+```
+
+When complete, you should see the project `SearchEngineTests` in the Java perspective of Eclipse. Keep in mind this is a read-only repository. You will not be able to commit and push any changes you make to this project.
 
 ### Verifying Environment
 
