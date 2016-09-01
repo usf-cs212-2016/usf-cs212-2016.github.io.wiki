@@ -21,6 +21,8 @@
 </tbody>
 </table>
 
+:white_check_mark: **Follow the [[Project Setup]] guide to setup your projects for the first time.**
+
 # Project Grading
 
 Each project grade is split into two components: functionality (evaluated with project checkpoints) and design (evaluated with code reviews). The following sections describe how these will be evaluated in more detail.
