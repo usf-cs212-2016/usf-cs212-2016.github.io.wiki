@@ -1,4 +1,4 @@
-This guide will help you setup your projects for the first time. You should not need to do this more than once unless you reinstall your computer.
+This guide will help you setup your projects for the first time. This assumes you have already followed the [[Setting Up SSH Keys]] guide. 
 
 ## Eclipse Projects
 
@@ -6,7 +6,21 @@ Pending
 
 ### Importing the `SearchEngine` Project
 
-Pending
+Before you can import your project solution/submission repository, you must create it. For this, click the Github Classroom link located at:
+
+<https://github.com/usf-cs212-2016/project-tests>
+
+Once your project repository is ready, copy the "Clone with SSH" link. The link should look similar to:
+
+```
+git@github.com:usf-cs212-2016/project-username.git
+```
+
+Replace `username` with your Github username. Then, use the "Import Projects from Git" feature in Eclipse to import this project:
+
+![](https://usf-cs212-2016.github.io/images/import-project.png)
+
+When complete, you should see the project `SearchEngine` in the Java perspective of Eclipse.
 
 ### Importing the `SearchEngineTests` Project
 
