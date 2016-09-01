@@ -1,4 +1,4 @@
-Project 1 Inverted Index
+Inverted Index
 =================================================
 
 For this project, you will write a Java program that recursively processes all text files in a directory and builds an inverted index to store the mapping from words to the documents and position within those documents where those words were found. 
