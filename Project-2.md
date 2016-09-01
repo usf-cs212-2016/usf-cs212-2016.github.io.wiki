@@ -1,4 +1,4 @@
-Project 2 Partial Search
+Partial Search
 =================================================
 
 For this project, you will extend your [[previous project|Project 1]] to support exact search and partial search. In addition to meeting the previous project requirements, your code must be able to parse a query file, generate a sorted list of search results from the inverted index, and support writing those results to a JSON file. 
