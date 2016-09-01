@@ -36,7 +36,7 @@
 
 <td width="33%">
 <sup>09/02 Friday</sup><br/>
-Lab: WordIndex
+[[Lab: WordIndex]]
 </td>
 </tr>
 
