@@ -2,6 +2,8 @@ This lab will be dedicated to making sure you can setup, submit, and test your f
 
 If you have not already, follow the [[Java and Eclipse Setup]] and [[Setting Up SSH Keys]] guides.
 
+:star: When you create your SSH keys, I recommend you do NOT set a passphrase unless you want increased security. Just press `ENTER` when prompted for a passphrase when generating your keys to skip that step.
+
 ## Due Tonight
 
 Please work on the following items in-class:
