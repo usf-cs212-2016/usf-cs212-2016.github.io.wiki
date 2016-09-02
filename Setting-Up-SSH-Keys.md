@@ -42,6 +42,8 @@ You need to generate SSH keys on both :computer: **your system** and on a :schoo
 
 2. If you do not have any keys, [generate a new SSH key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/). You will need the output of the `*.pub` key you create on both systems later.
 
+  :star: I recommend you do **NOT** set a passphrase when you generate your SSH keys. Just hit `ENTER` when prompted for a passphrase when you are creating your keys.
+
 ## Authorize Your System on CS Labs
 
 In a Terminal window on :computer: your system (Mac or Linux), change to the directory with your SSH keys. Make sure your public key is listed there. You *should* be able to use these commands:
