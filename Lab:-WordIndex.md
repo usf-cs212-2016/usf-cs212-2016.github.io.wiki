@@ -26,7 +26,7 @@ Please work on the following items in-class:
       /home/public/cs212/homework [username] WordIndex
       ```
 
-      Replace `[username]` with your Github username. 
+      Replace `[username]` with your **GITHUB** :octocat: username. 
 
   - Follow the [[Project Setup]] guide to setup your project repositories. *(Optional)*
 
