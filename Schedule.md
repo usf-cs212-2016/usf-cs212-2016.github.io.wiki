@@ -50,7 +50,7 @@
 
 <td width="33%">
 <sup>09/07 Wednesday</sup><br/>
-[Files &amp; Exceptions](https://github.com/usf-cs212-2016/lectures/tree/master/Files%20and%20Exceptions)
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Files%20and%20Exceptions">Files &amp; Exceptions</a>
 </td>
 
 <td width="33%">
