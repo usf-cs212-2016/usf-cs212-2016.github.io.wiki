@@ -26,9 +26,65 @@
 
 ## Homework Testing
 
-1. **Local Testing:** Pending
+While you are working on the homework solution, you should test your code locally. You can do this using the provided JUnit tests, but you are also recommended to write your own test code too.
 
-2. **Remote Testing:** Pending
+Before you submit the homework, you should test your submission remotely. If it passes remotely, then it will also pass when the teacher assistants grade your homework. Details are below.
+
+### Local Testing
+
+Most of the Java classes provided to you do not have a `public static void main(String[] args)` method, so you cannot run those files normally. You are welcome to create a `main()` method for testing purposes if you want.
+
+However, you should also run the JUnit tests provided with the homework template. Those can be found in the `test` subdirectory. You should focus on only the first test in the file, and the move on from there. It is important you only try to pass one test at a time, because the changes you make may affect other tests. If you are unsure how to run JUnit tests from Eclipse, please post on Piazza, stop by office hours, or stop by the CS Tutoring Center.
+
+### Remote Testing
+
+You can test your homework remotely by running the `/home/public/cs212/homework` script on one of the LS G12 lab computers. 
+
+To [log in remotely to a lab computer](http://tutoringcenter.cs.usfca.edu/resources/logging-in-remotely.html), you first need to SSH into `stargate.cs.usfca.edu` and then into `g12##.cs.usfca.edu` where `##` is a 2 digit number between `01` and `28`. Then, you run the `/home/public/cs212/homework` script. The first argument should be your **Github** username, and the properly capitalized homework name as the second argument. 
+
+On a Mac or Linux system, this is essentially:
+
+```
+ssh csuser@stargate.cs.usfca.edu
+ssh g12##@cs.usfca.edu
+/home/public/cs212/homework gituser HomeworkName
+```
+
+Replace `csuser` with your USF CS username, `##` with a number of a lab computer between `01` and `28`,  `gituser` with your Github username, and finally `HomeworkName` with the properly capitalized homework name.
+
+For example, I would enter the following commands on my Mac or Linux system to test the `WordIndex` homework remotely:
+
+```
+ssh sjengle@stargate.cs.usfca.edu
+ssh g1207@cs.usfca.edu
+/home/public/cs212/homework sjengle WordIndex
+```
+
+(My CS username and Github username are the same.)
+
+#### Bonus: Aliases 
+
+You will be doing this quite a bit, so I recommend making an alias. For example, I can add the following line to my `~/.bashrc` file on a lab computer:
+
+```
+alias hw="/home/public/cs212/homework sjengle"
+```
+
+After logging out and in again, I can test the `WordIndex` homework using:
+
+```
+hw WordIndex
+```
+
+Not sure how to add an alias to your `~/.bashrc` file? There are lots of guides on the web, but you could run the following command from any lab computer:
+
+```
+echo "alias hw=\"/home/public/cs212/homework username\"" >> ~/.bashrc; . ~/.bashrc
+```
+
+Do not forget to replace `username` with your **Github** username before pressing Enter. After running the above line, you should be able to use `hw` instead of `/home/public/cs212/homework username` to run the homework script.
+
+You only need to set the alias once. Every time you login again, the `.bashrc` file will re-add that alias for you.
 
 ## Homework Submission
 
