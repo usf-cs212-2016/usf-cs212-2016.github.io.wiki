@@ -3,7 +3,7 @@
 <table><tbody><tr>
 <td>
 <a href="https://github.com/usf-cs212-2016/template-wordindex">WordIndex</a><br/>
-<a>JSONWriter</a><br/>
+<a href="https://github.com/usf-cs212-2016/template-simplejsonwriter">SimpleJSONWriter</a><br/>
 <a>ParameterParser</a><br/>
 <a>FileSorter</a><br/>
 <a>LinkParser</a><br/>
