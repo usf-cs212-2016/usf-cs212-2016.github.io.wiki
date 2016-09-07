@@ -55,7 +55,7 @@
 
 <td width="33%">
 <sup>09/09 Friday</sup><br/>
-Lab: JSONWriter
+[[Lab: JSONWriter]]
 <div align="right"><sub>Drop Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 </tr>
