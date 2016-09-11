@@ -65,12 +65,12 @@
 <td nowrap><sup>04</sup></td>
 <td width="33%">
 <sup>09/12 Monday</sup><br/>
-OOP Principles
+[OOP: Terminology](https://github.com/usf-cs212-2016/lectures/tree/master/OOP%20Principles)
 </td>
 
 <td width="33%">
 <sup>09/14 Wednesday</sup><br/>
-Mutability
+[OOP: Mutability](https://github.com/usf-cs212-2016/lectures/tree/master/OOP%20Principles)
 </td>
 
 <td width="33%">
