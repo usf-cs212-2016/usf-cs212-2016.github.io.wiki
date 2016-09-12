@@ -65,7 +65,19 @@ If you are failing any of the tests, focus on the first failing test in the file
 
 You should not try to remotely test your code until you are passing all of the associated tests locally. To remotely test your code, you should:
 
-- Pending
+1. Log into [GitHub](https://github.com/usf-cs212-2016) and browse to your project submission repository. Follow the [Creating Releases](https://help.github.com/articles/creating-releases/) guide to create a project release. You must use the format `v#.#` where the first `#` is the project number, and the second `#` is the version number. 
+
+  For example, if this is your first release of project 1, the version number should be `v1.0`. Your second release of project 1 should be `v1.1`. When you move on to the next project, the version number should reset. So, the first release of project 2 should be `v2.0`.
+
+2. SSH into one of the LS G12 lab computers.
+
+3. Run the `project` script as follows:
+  ```
+  /home/public/cs212/project GitHubUserName v#.#
+  ```
+  Replace `GitHubUserName` with your **GitHub** username, and `v#.#` with your 
+
+More pending.
 
 ## Debugging Tests
 
