@@ -61,9 +61,7 @@ The grading for the [[final project|Project 5]] is slightly different since it w
 
 ### Checkpoint Verification
 
-You do not automatically pass project functionality when the tests are passing locally on your system. Your project functionality must be verified by an instructor or TA.
-
-:construction: *The process for this is TBA.*
+You do not automatically pass project functionality when the tests are passing locally on your system. Your project functionality must be verified by an instructor or TA. See the [[Project Verification]] guide for details.
 
 <table><tbody><tr><td><div>
 :ballot_box_with_check: You <em>may</em> submit projects 1, 2, and 3 for functionality testing at the same time (although this is <em>NOT</em> recommended). This is only advantageous if you fall behind and are trying to make the project <a href="https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Syllabus#pass-requirements">Pass Requirements</a> in the syllabus.
@@ -111,7 +109,7 @@ Otherwise, you may resubmit your project for code review as many times as it tak
 
 ### Code Review Appointments
 
-:construction: *The process for this is TBA.*
+The TAs will provide instructions on how to sign up for code review after you follow the [[Project Verification]] steps successfully.
 
 ## Project Extra Credit
 
