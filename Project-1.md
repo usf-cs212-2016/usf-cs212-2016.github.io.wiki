@@ -17,7 +17,7 @@ For example, suppose we have the following mapping stored in our inverted index:
 			3,
 			8
 		],
-	"venomous.txt": [
+		"venomous.txt": [
 			2
 		]
 	}
@@ -127,7 +127,7 @@ The output of your program should be a file that contains the contents of your i
 			3,
 			8
 		],
-	"venomous.txt": [
+		"venomous.txt": [
 			2
 		]
 	}
