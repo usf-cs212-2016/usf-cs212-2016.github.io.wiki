@@ -2,8 +2,8 @@
 
 <table><tbody><tr>
 <td>
-<a href="https://github.com/usf-cs212-2016/template-wordindex">WordIndex</a><br/>
-<a href="https://github.com/usf-cs212-2016/template-simplejsonwriter">SimpleJSONWriter</a><br/>
+<a href="https://classroom.github.com/assignment-invitations/799eccec14c54a425349ee08952d3312">WordIndex</a><br/>
+<a href="https://classroom.github.com/assignment-invitations/c0ebb66c843062aee7cde50fe4ee5cfd">SimpleJSONWriter</a><br/>
 <a href="https://classroom.github.com/assignment-invitations/9bbf3032f4e8f50ea8540b37ab85d6bc">ArgumentParser</a><br/>
 <a>FileSorter</a><br/>
 <a>LinkParser</a><br/>
