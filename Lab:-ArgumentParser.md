@@ -6,7 +6,7 @@ During lab, please work on the following items:
 
   :clock11: *This homework is due at 11:59pm tonight.*
 
-- [ ] Begin working on the [ArgumentParser]() homework and [verify your homework passes the tests remotely](https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Homework#remote-testing).
+- [ ] Begin working on the [ArgumentParser](https://classroom.github.com/assignment-invitations/9bbf3032f4e8f50ea8540b37ab85d6bc) homework and [verify your homework passes the tests remotely](https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Homework#remote-testing).
 
   :clock11: *This homework is due at 11:59pm next week.*
 
