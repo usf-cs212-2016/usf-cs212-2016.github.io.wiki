@@ -75,7 +75,7 @@
 
 <td width="33%">
 <sup>09/16 Friday</sup><br/>
-Lab: ParameterParser
+[[Lab: ArgumentParser]]
 </td>
 </tr>
 
