@@ -84,13 +84,13 @@
 <td nowrap><sup>05</sup></td>
 <td width="33%">
 <sup>09/19 Monday</sup><br/>
-Inheritance<br/>
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Inheritance">Inheritance</a><br/>
 <div align="right"><sub>Project 1 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
 <td width="33%">
 <sup>09/21 Wednesday</sup><br/>
-Casting
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Inheritance">Inheritance</a>
 </td>
 
 <td width="33%">
