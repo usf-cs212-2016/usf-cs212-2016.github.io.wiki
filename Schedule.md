@@ -95,7 +95,7 @@
 
 <td width="33%">
 <sup>09/23 Friday</sup><br/>
-Lab: FileSorter
+[[Lab: PathComparators]]
 </td>
 </tr>
 
