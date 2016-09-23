@@ -4,7 +4,7 @@ During lab, please work on the following items:
 
   - [ ] Complete the [ArgumentParser](https://classroom.github.com/assignment-invitations/9bbf3032f4e8f50ea8540b37ab85d6bc) homework, which is due at 11:59pm tonight.
 
-  - [ ] Begin working on the [PathComparator]() homework, which is due at 11:59pm next Friday.
+  - [ ] Begin working on the [PathComparators]() homework, which is due at 11:59pm next Friday.
 
   - [ ] Complete the Inheritance quizzes on Canvas if you haven't already, which are due at 11:59pm this upcoming Wednesday. 
 
