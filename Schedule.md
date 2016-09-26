@@ -104,7 +104,7 @@
 <td nowrap><sup>06</sup></td>
 <td width="33%">
 <sup>09/26 Monday</sup><br/>
-Regular Expressions
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Regular%20Expressions">Regular Expressions</a>
 </td>
 
 <td width="33%">
