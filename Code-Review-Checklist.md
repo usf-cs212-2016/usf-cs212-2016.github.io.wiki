@@ -1,6 +1,10 @@
 This is just a basic checklist. Each code review is different. The overall goal is to improve the code design to be encapsulated, generalized, and efficient.
 
-### Pre-Check
+## Process Information
+
+This is what I go through at the start and end of the code review.
+
+### Pre-Check Steps
 
 - [ ] Verify with the student Github is up to date.
 
@@ -13,6 +17,24 @@ This is just a basic checklist. Each code review is different. The overall goal 
 - [ ] Clone project into Eclipse.
 
 - [ ] Switch to a `review` branch (or similar name).
+
+### Post-Review Steps
+
+- [ ] Commit and push changes to Github.
+
+- [ ] Open a pull request and assign to the student and the appropriate milestone. 
+
+- [ ] If the student passed the code review, update the grade on Canvas. Indicate the student may move on to the next project in the pull request. Here is some sample text:
+
+  > Pending
+
+- [ ] If the student did not pass the code review, indicate the student should address the comments and resubmit. Here is some sample text:
+
+  > Pending
+
+## Review Information
+
+This is what I am looking for during each code review.
 
 ### Basic Checks
 
