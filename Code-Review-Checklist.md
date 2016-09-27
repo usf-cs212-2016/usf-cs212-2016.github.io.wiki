@@ -24,13 +24,30 @@ This is what I go through at the start and end of the code review.
 
 - [ ] Open a pull request and assign to the student and the appropriate milestone. 
 
-- [ ] If the student passed the code review, update the grade on Canvas. Indicate the student may move on to the next project in the pull request. Here is some sample text:
+- [ ] If the student passed the code review, update the grade on Canvas. Indicate the student may move on to the next project in the pull request. Here is some sample text you can copy/paste into the pull request description:
 
-  > Pending
+  ```
+Congratulations, you passed code review! The next steps are:
+ 
+1. Click the "Merge Pull Request" button to merge the `review` branch into the `master` branch on Github.
+2. Click the "Delete Branch" button to delete the `review` branch after the merge is complete.
+3. Pull the changes to the `master` branch into your Eclipse environment.
+4. Address any remaining `TODO` comments before starting the next project, and make a final project release for this project. **Please do not skip this step!**
+5. Begin working on the next project.
+```
 
-- [ ] If the student did not pass the code review, indicate the student should address the comments and resubmit. Here is some sample text:
+- [ ] If the student did not pass the code review, indicate the student should address the comments and resubmit. Here is some sample text you can copy/paste into the pull request description:
 
-  > Pending
+  ```
+Please resubmit your project. The next steps are:
+ 
+1. Click the "Merge Pull Request" button to merge the `review` branch into the `master` branch on Github.
+2. Click the "Delete Branch" button to delete the `review` branch after the merge is complete.
+3. Pull the changes to the `master` branch into your Eclipse environment.
+4. Address all of the `TODO` comments. Post on Piazza if there are any comments you do not understand.
+5. Follow the same process (creating a project release, opening an issue, and signing up for code review) to resubmit your project. Please do this within a week of this review.
+6. *Do not begin working on the next project unless you are concerned about the next checkpoint.* We will not review the code for the next project until you pass code review for this project!
+```
 
 ## Review Information
 
