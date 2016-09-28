@@ -109,7 +109,7 @@
 
 <td width="33%">
 <sup>09/28 Wednesday</sup><br/>
-Unit Testing
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Unit%20Testing">Unit Testing</a>
 </td>
 
 <td width="33%">
