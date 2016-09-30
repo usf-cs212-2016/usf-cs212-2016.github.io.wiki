@@ -56,7 +56,15 @@ The [LinkParser](https://classroom.github.com/assignment-invitations/f4b21ebe4b8
 
 The quizzes covered so far include:
 
-- Pending
+- [OOP: Members](https://usfca.instructure.com/courses/1563227/assignments/6605885)
+- [OOP: Instances](https://usfca.instructure.com/courses/1563227/assignments/6617142)
+- [OOP: Mutability, Part 1](https://usfca.instructure.com/courses/1563227/assignments/6605896)
+- [OOP: Mutability, Part 2](https://usfca.instructure.com/courses/1563227/assignments/6605894)
+- [Inheritance: Basics](https://usfca.instructure.com/courses/1563227/assignments/6605883)
+- [Inheritance: Casting](https://usfca.instructure.com/courses/1563227/assignments/6605890)
+- [Inheritance: Final Keyword](https://usfca.instructure.com/courses/1563227/assignments/6605884)
+- [Inheritance: Collections Revisited](https://usfca.instructure.com/courses/1563227/assignments/6605893)
+- [Regex Basics](https://usfca.instructure.com/courses/1563227/assignments/6605892)
 
 You can find all of the code and videos for this course thus far in the [[Schedule]]. If you have questions about an assignment, quiz, or lecture, please post on [Piazza](https://piazza.com/usfca/fall2016/cs212/home). You can post anonymously if you are uncomfortable with revealing your name to other students, or post privately if appropriate.
 
