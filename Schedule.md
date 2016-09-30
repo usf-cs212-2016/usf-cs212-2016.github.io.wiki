@@ -114,7 +114,7 @@
 
 <td width="33%">
 <sup>09/30 Friday</sup><br/>
-Lab: LinkParser
+[[Lab: LinkParser]]
 </td>
 </tr>
 
