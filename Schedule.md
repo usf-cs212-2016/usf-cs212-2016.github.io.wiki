@@ -123,7 +123,7 @@
 <td nowrap><sup>07</sup></td>
 <td width="33%">
 <sup>10/03 Monday</sup><br/>
-Exam 1 Review
+[[Exam 1 Review]]
 </td>
 
 <td width="33%">
