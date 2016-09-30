@@ -6,7 +6,7 @@
 <a href="https://classroom.github.com/assignment-invitations/c0ebb66c843062aee7cde50fe4ee5cfd">SimpleJSONWriter</a><br/>
 <a href="https://classroom.github.com/assignment-invitations/9bbf3032f4e8f50ea8540b37ab85d6bc">ArgumentParser</a><br/>
 <a href="https://classroom.github.com/assignment-invitations/02357e1c5640f9f45ec106f98214ced4">PathComparators</a><br/>
-<a>LinkParser</a><br/>
+<a href="https://classroom.github.com/assignment-invitations/f4b21ebe4b8cbbd50781797e91bdfdb1">LinkParser</a><br/>
 </td><td>
 <a>HTMLParser</a><br/>
 <a>MemoryGame</a><br/>
