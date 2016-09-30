@@ -38,12 +38,12 @@ You must be in-class for the retake. The retake format is the same as before, ex
 
 The exam will cover topics on all of the lecture slides, homework assignments, quizzes, and additional resources covered thus far in class. The lectures covered so far include:
 
-- Data Structures Basics, Iteration, and Search
-- Files and Exceptions
-- Object-Oriented Programming, Terminology, and Mutability
-- Inheritance Basics, Casting, Abstract vs Interface, and Nested Classes
-- Regular Expressions
-- Software Testing and Unit Testing
+- [Data Structures](https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Data-Structures)
+- [Files and Exceptions](https://github.com/usf-cs212-2016/lectures/tree/master/Files%20and%20Exceptions)
+- [Object-Oriented Programming](https://github.com/usf-cs212-2016/lectures/tree/master/OOP%20Principles)
+- [Inheritance](https://github.com/usf-cs212-2016/lectures/tree/master/Inheritance)
+- [Regular Expressions](https://github.com/usf-cs212-2016/lectures/tree/master/Regular%20Expressions)
+- [Unit Testing](https://github.com/usf-cs212-2016/lectures/tree/master/Unit%20Testing)
 
 The assignments covered so far include:
 
