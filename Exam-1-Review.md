@@ -36,7 +36,7 @@ You must be in-class for the retake. The retake format is the same as before, ex
 
 ## Exam Topics
 
-The exam will cover topics on all of the lecture slides, videos, homework assignments, quizzes, and additional resources covered thus far in class. The pages covered so far include:
+The exam will cover topics on all of the lecture slides, homework assignments, quizzes, and additional resources covered thus far in class. The lectures covered so far include:
 
 - Data Structures Basics, Iteration, and Search
 - Files and Exceptions
@@ -47,10 +47,12 @@ The exam will cover topics on all of the lecture slides, videos, homework assign
 
 The assignments covered so far include:
 
-- WordIndex
-- JSONWriter
-- ArgumentParser
-- PathComparators
+- [WordIndex](https://classroom.github.com/assignment-invitations/799eccec14c54a425349ee08952d3312)
+- [SimpleJSONWriter](https://classroom.github.com/assignment-invitations/c0ebb66c843062aee7cde50fe4ee5cfd)
+- [ArgumentParser](https://classroom.github.com/assignment-invitations/9bbf3032f4e8f50ea8540b37ab85d6bc)
+- [PathComparators](https://classroom.github.com/assignment-invitations/02357e1c5640f9f45ec106f98214ced4)
+
+The [LinkParser](https://classroom.github.com/assignment-invitations/f4b21ebe4b8cbbd50781797e91bdfdb1) assignment will **NOT** be on the exam, but may be useful to work on since it involves regular expressions.
 
 The quizzes covered so far include:
 
