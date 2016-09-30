@@ -66,8 +66,88 @@ The quizzes covered so far include:
 - [Inheritance: Collections Revisited](https://usfca.instructure.com/courses/1563227/assignments/6605893)
 - [Regex Basics](https://usfca.instructure.com/courses/1563227/assignments/6605892)
 
+The following bonus topics will **not** be on the exam:
+
+- **Generics**: You will have to use generic types with data structures or when implementing interfaces that require the generic types. However, you will not have to understand how to define a class using generic types.
+
+- **Possessive Quantifiers**: These types of quantifiers, like `*+`, `++`, and `?+`, will not be on the exam.
+
+- **Software Testing**: You only need to understand unit testing. The software testing motivation and approaches slides will not be on the exam.
+
+- **Unit Testing:**: You only need to understand how to create and use basic JUnit unit tests. You do not need to understand how to use parameterized tests or test suites.
+
 You can find all of the code and videos for this course thus far in the [[Schedule]]. If you have questions about an assignment, quiz, or lecture, please post on [Piazza](https://piazza.com/usfca/fall2016/cs212/home). You can post anonymously if you are uncomfortable with revealing your name to other students, or post privately if appropriate.
 
 ## Example Topics
 
-Pending
+The following are some example topics that you may want to make sure you understand. This is a non-comprehensive list. Some of these topics may not appear on the exam and some topics not covered here may appear on the exam.
+
+- You should understand what each **keyword** in Java means, including: `public`, `private`, `static`, `final`, `class`, `abstract`, and `interface`.
+
+- You should understand the difference between a **primitive type** and an **object**.
+
+- You should understand how to use different control-flow statements, such as `if`, `else if`, `else` statements, `for` and enhanced `for` loops, `while` and `do-while` loops, `switch` statements, and how to use related keywords such as `break`, `continue`, and `return`.
+
+- You should understand how to create and use `String` objects.
+
+- You should be familiar with the `Object` class and all of its methods.
+
+- You should understand how to use the `new` keyword and its significance when it comes to memory allocation and the `final` keyword.
+
+- You should understand the difference between **mutable** versus **immutable** objects, and when it is safe to pass a reference of an object.
+
+- You should understand the difference between the abstract data types **list**, **set**, and **map**.
+
+- You should understand how and when to use different **built-in data structures**, such as `ArrayList`, `LinkedList`, `HashSet`, `TreeSet`, `HashMap`, and `TreeMap`.
+
+- You should understand how to create, access, and efficiently iterate through a **nested data structure**.
+
+- You should understand how to create and use classes, including the meaning of terms like **constructors**, **methods**, and **members**.
+
+- You should understand how to design a class to be both **generalized** and **encapsulated**.
+
+- You should understand how to **overload** and **override** methods.
+
+- You should understand the difference between **checked** and **unchecked** exceptions.
+
+- You should understand how to **catch and throw** exceptions.
+
+- You should understand how to use a **try-with-resources block**, as well as a traditional `try`/`catch`/`finally` block.
+
+- You should understand the difference between a **relative path** and **absolute path**.
+
+- You should understand how to **read and write to files** line-by-line and traverse directories using the Java 8 NIO package and the `Path`, `Paths`, `Files`, `BufferedReader`, `BufferedWriter`, and `DirectoryStream` classes.
+
+  :warning: *If you are still using Java 6-style File I/O, you need to learn how to use the NIO package for the exam. This means no more `File` class!*
+
+- You should understand inheritance-related terms such as **superclass**, **subclass**, **direct**, and **indirect**, as well as keywords such as `this` and `super`.
+
+- You should understand the difference between an **interface** and an **abstract class**.
+
+- You should understand how to create a **nested class**, and the difference between different types of nested classes.
+
+- You should understand how to create an **anonymous inner class**, and the inheritance relationships that class has to its outer class and its superclass. 
+
+- You should understand concepts such as **upcasting** and **downcasting**, as well as how they are useful.
+
+- You should understand how to extend the `Comparator` and `Comparable` interfaces to allow for custom sorting  using `Collections.sort()`.
+
+- You should understand how to use the `Pattern` and `Matcher` classes in Java to handle regular expressions.
+
+- You should understand how to create **character classes**, such as `[a-z]` and `[^0-9]`, in regular expressions.
+
+- You should understand how to use **predefined character classes** such as `\w`, `\W`, `\s`, `\S`, and `.` in regular expressions.
+
+- You should understand how to use the `?`, `*`, and `+` **quantifiers** in regular expressions.
+
+- You should understand the difference between a **greedy** versus **reluctant** quantifier in regular expressions.
+
+- You should understand how to create and use **capturing groups** and **non-capturing groups** in regular expressions.
+
+- You should understand how to use the `i`, `m`, and `s` flags.
+
+- You should understand how to use the `^`, `$`, `\A`, `\z`, and `\b` boundary matchers.
+
+- You should understand the different ways to use the `?` character in a regular expression. For example: `(?i)` to turn on the i flag, `(?:i)` to create a non-capturing group that matches the `i` character, `[?!]` to create a character class that matches the `?` and `!` characters, `.?` to match any character 0 or 1 times (greedy), and `.+?` to match any character 1 or more times (reluctant).
+
+- You should understand how to create and use **unit tests** using JUnit. This includes using annotations like `@Before`, `@Test`, and `@After`, and using `org.junit.Assert` statements like `assertEquals()`, `assertArrayEquals()`, `assertTrue()`, and `assertFalse()`. 
