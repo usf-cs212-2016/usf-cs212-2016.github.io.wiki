@@ -36,4 +36,28 @@ You must be in-class for the retake. The retake format is the same as before, ex
 
 ## Exam Topics
 
+The exam will cover topics on all of the lecture slides, videos, homework assignments, quizzes, and additional resources covered thus far in class. The pages covered so far include:
+
+- Data Structures Basics, Iteration, and Search
+- Files and Exceptions
+- Object-Oriented Programming, Terminology, and Mutability
+- Inheritance Basics, Casting, Abstract vs Interface, and Nested Classes
+- Regular Expressions
+- Software Testing and Unit Testing
+
+The assignments covered so far include:
+
+- WordIndex
+- JSONWriter
+- ArgumentParser
+- PathComparators
+
+The quizzes covered so far include:
+
+- Pending
+
+You can find all of the code and videos for this course thus far in the [[Schedule]]. If you have questions about an assignment, quiz, or lecture, please post on [Piazza](https://piazza.com/usfca/fall2016/cs212/home). You can post anonymously if you are uncomfortable with revealing your name to other students, or post privately if appropriate.
+
+## Example Topics
+
 Pending
