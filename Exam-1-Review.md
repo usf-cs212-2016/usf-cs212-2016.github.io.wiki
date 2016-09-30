@@ -74,7 +74,7 @@ The following bonus topics will **not** be on the exam:
 
 - **Software Testing**: You only need to understand unit testing. The software testing motivation and approaches slides will not be on the exam.
 
-- **Unit Testing:**: You only need to understand how to create and use basic JUnit unit tests. You do not need to understand how to use parameterized tests or test suites.
+- **Unit Testing**: You only need to understand how to create and use basic JUnit unit tests. You do not need to understand how to use parameterized tests or test suites.
 
 You can find all of the code and videos for this course thus far in the [[Schedule]]. If you have questions about an assignment, quiz, or lecture, please post on [Piazza](https://piazza.com/usfca/fall2016/cs212/home). You can post anonymously if you are uncomfortable with revealing your name to other students, or post privately if appropriate.
 
