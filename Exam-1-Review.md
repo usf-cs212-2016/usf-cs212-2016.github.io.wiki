@@ -2,10 +2,10 @@
 
 The exam will take the entire class time of 65 minutes. The questions may consist of multiple choice (radio buttons), multiple answer (checkboxes), fill in the blank (text box), short answer (essay box), and short code snippets (essay box). The exam must be taken on the **lab computers** and will be conducted in Canvas. The exam is **closed-book closed-note** with these exceptions:
 
-  1. You may reference the [Java 8 API Documentation](http://docs.oracle.com/javase/8/docs/api/) on the lab computers.
+  1. You may reference the [Java 8 API Documentation](http://docs.oracle.com/javase/8/docs/api/) and the [JUnit API Documentation](http://junit.org/junit4/javadoc/latest/index.html) on the lab computers.
 
     <table><tbody><tr><td>
-    :warning: <em>The exam and the API are the only websites you may have open. You may not browse to any other page. Examples of what is not allowed include: the official Java tutorials, code examples on Github or StackOverflow, lecture slides, YouTube videos, or the old quizzes on Canvas. This is not an exhaustive list. Any website not explicitly authorized should be considered unauthorized.</em>
+    :warning: <em>The exam and the APIs above are the only websites you may have open. You may not browse to any other page. Examples of what is not allowed include: the official Java tutorials, code examples on Github or StackOverflow, lecture slides, YouTube videos, or the old quizzes on Canvas. This is not an exhaustive list. Any website not explicitly authorized should be considered unauthorized.</em>
     </td></tr></tbody></table>
 
   2. You may ask the instructor for clarification on an exam question.
