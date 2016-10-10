@@ -142,7 +142,7 @@ Exam 1 Retake
 <td nowrap><sup>08</sup></td>
 <td width="33%">
 <sup>10/10 Monday</sup><br/>
-HTTP &amp; Sockets<br/>
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Sockets">HTTP &amp; Sockets</a><br/>
 <div align="right"><sub>Project 2 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
