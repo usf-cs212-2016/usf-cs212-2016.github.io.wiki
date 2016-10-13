@@ -153,7 +153,7 @@ Exam 1 Retake
 
 <td width="33%">
 <sup>10/14 Friday</sup><br/>
-Lab: HTMLParser
+[[Lab: HTMLCleaner]]
 </td>
 </tr>
 
