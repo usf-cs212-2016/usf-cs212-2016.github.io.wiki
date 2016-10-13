@@ -8,7 +8,7 @@
 <a href="https://classroom.github.com/assignment-invitations/02357e1c5640f9f45ec106f98214ced4">PathComparators</a><br/>
 <a href="https://classroom.github.com/assignment-invitations/f4b21ebe4b8cbbd50781797e91bdfdb1">LinkParser</a><br/>
 </td><td>
-<a>HTMLParser</a><br/>
+<a href="https://classroom.github.com/assignment-invitations/4baf24a731b6d22808a3330b465950d8">HTMLCLeaner</a><br/>
 <a>MemoryGame</a><br/>
 <a>Logging</a><br/>
 <a>MultiReaderLock</a><br/>
