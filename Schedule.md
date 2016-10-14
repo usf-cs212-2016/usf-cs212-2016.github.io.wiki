@@ -181,17 +181,17 @@ Lab: MemoryGame
 <td nowrap><sup>10</sup></td>
 <td width="33%">
 <sup>10/24 Monday*</sup><br/>
-Guest Speaker TBA
+Guest Speaker
 </td>
 
 <td width="33%">
 <sup>10/26 Wednesday*</sup><br/>
-Guest Speaker TBA
+Guest Speaker
 </td>
 
 <td width="33%">
 <sup>10/28 Friday*</sup><br/>
-Guest Speaker TBA
+Optional Lab
 </td>
 </tr>
 
