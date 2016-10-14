@@ -181,13 +181,13 @@ Lab: MemoryGame
 <td nowrap><sup>10</sup></td>
 <td width="33%">
 <sup>10/24 Monday*</sup><br/>
-Guest Speaker<br/>
+<a href="https://usfca.instructure.com/courses/1563227/assignments/6622448">Guest Speaker</a><br/>
 <sup>Attendance Mandatory</sup>
 </td>
 
 <td width="33%">
 <sup>10/26 Wednesday*</sup><br/>
-Guest Speaker<br/>
+<a href="https://usfca.instructure.com/courses/1563227/assignments/6622451">Guest Speaker</a><br/>
 <sup>Attendance Mandatory</sup>
 </td>
 
