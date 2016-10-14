@@ -304,7 +304,7 @@ User Login Demo
 </td>
 
 <td width="33%">
-<sup>12/06 Wednesday</sup><br/>
+<sup>12/07 Wednesday</sup><br/>
 Search Engine Demo
 <div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
