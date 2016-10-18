@@ -193,7 +193,7 @@ Cookies &amp; Sessions
 
 <td width="33%">
 <sup>10/28 Friday*</sup><br/>
-Optional Lab
+[[Lab: Extra Credit]]
 </td>
 </tr>
 
