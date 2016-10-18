@@ -172,7 +172,7 @@ Cookies &amp; Sessions
 
 <td width="33%">
 <sup>10/21 Friday</sup><br/>
-Lab: MemoryGame
+[[Lab: HeaderServlet]]
 </td>
 </tr>
 
