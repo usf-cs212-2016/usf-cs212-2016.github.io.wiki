@@ -167,7 +167,7 @@ Exam 1 Retake
 
 <td width="33%">
 <sup>10/19 Wednesday</sup><br/>
-Cookies &amp; Sessions
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Sessions">Cookies &amp; Sessions</a>
 </td>
 
 <td width="33%">
