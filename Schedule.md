@@ -209,7 +209,7 @@ Exam 1 Retake
 
 <td width="33%">
 <sup>11/02 Wednesday</sup><br/>
-Thread States
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Thread%20Basics">Thread Basics</a>
 </td>
 
 <td width="33%">
