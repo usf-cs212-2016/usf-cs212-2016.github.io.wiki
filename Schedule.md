@@ -214,7 +214,7 @@ Exam 1 Retake
 
 <td width="33%">
 <sup>11/04 Friday</sup><br/>
-Lab: Logging
+[[Lab: Logging]]
 <div align="right"><sub>Withdraw Deadline</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 </tr>
