@@ -6,4 +6,6 @@
 
 - [ ] Complete the [Debugging](https://usfca.instructure.com/courses/1563227/assignments/6605889) and [Multithreading: Basics](https://usfca.instructure.com/courses/1563227/assignments/6605888) quizzes in Canvas by 11:59pm next Friday.
 
-- [ ] Pending
+- [ ] Work on your [[projects|Projects]] if you are not caught up with the checkpoint deadlines.
+
+This is the last *light* week where there will not be a programming homework. Take advantage of it to get caught up on your projects!
