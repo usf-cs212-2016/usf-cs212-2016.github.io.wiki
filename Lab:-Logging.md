@@ -8,4 +8,6 @@
 
 - [ ] Work on your [[projects|Projects]] if you are not caught up with the checkpoint deadlines.
 
-This is the last *light* week where there will not be a programming homework. Take advantage of it to get caught up on your projects!
+This is the last *light* week where there will not be a programming homework. Take advantage of it to get caught up on your projects! 
+
+This is especially important, since you **cannot** move on to project 4 until you are caught up on projects 1 through 3. To be explicit, you cannot start working on project 4 functionality and pass the checkpoint until you have passed code review for project 3.
