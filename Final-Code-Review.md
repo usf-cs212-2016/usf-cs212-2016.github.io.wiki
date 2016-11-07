@@ -20,7 +20,7 @@ Your last code review appointment will be during finals week. You will receive a
 
 ### Appointment Signup
 
-You can sign up for a final code review appointment by logging into Canvas, clicking the "Calendar" icon at the side (below Courses), and then clicking on the "Scheduler" tab. You should see an appointment block titled "CS 212 Fall 2016". Each appointment is 30 minutes.
+You can [sign up for a final code review appointment](https://usfca.instructure.com/calendar#view_name=scheduler&view_start=2016-12-12&appointment_group_id=7651) by logging into Canvas, clicking the "Calendar" icon at the side (below Courses), and then clicking on the "Scheduler" tab. You should see an appointment block titled "CS 212 Fall 2016". Each appointment is 30 minutes.
 
 Each person must sign up for exactly 1 appointment, which will be enforced by Canvas. Sign up quickly so you can work around your final exam and travel schedules. If you cannot make one of the listed times, please post on Piazza.
 
