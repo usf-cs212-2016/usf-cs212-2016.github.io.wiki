@@ -224,12 +224,14 @@ Exam 1 Retake
 <td nowrap><sup>12</sup></td>
 <td width="33%">
 <sup>11/07 Monday</sup><br/>
-Synchronization
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Thread%20Basics">Synchronization</a><br/>
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading">Custom Locks</a>
 </td>
 
 <td width="33%">
 <sup>11/09 Wednesday</sup><br/>
-Custom Locks
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading">Custom Locks</a><br/>
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading">Work Queues</a>
 </td>
 
 <td width="33%">
