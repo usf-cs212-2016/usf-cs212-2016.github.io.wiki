@@ -245,12 +245,13 @@ Lab: MultiReaderLock
 <td nowrap><sup>13</sup></td>
 <td width="33%">
 <sup>11/14 Monday</sup><br/>
-Work Queues
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading">Work Queues</a><br/>
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading">Volatile Keyword</a>
 </td>
 
 <td width="33%">
 <sup>11/16 Wednesday</sup><br/>
-Work Queues
+Thread Liveness
 </td>
 
 <td width="33%">
