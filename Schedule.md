@@ -236,7 +236,7 @@ Exam 1 Retake
 
 <td width="33%">
 <sup>11/11 Friday</sup><br/>
-Lab: MultiReaderLock
+[[Lab: ReadWriteLock]]
 </td>
 </tr>
 
