@@ -9,7 +9,7 @@ The input and output requirements of this project are identical to the previous 
 
 For this project, your code must pass all of the [[previous project requirements|Project 3]] and support the following additional functionality:
 
-- Create a custom **reentrant** lock class that allows multiple concurrent read operations, but non-concurrent write and read/write operations. See the associated homework for details.
+- Create a custom ~~reentrant~~ lock class that allows multiple concurrent read operations, but non-concurrent write and read/write operations. See the associated homework for details.
 
 - Create a thread-safe inverted index using the custom lock class above.
 
