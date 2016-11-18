@@ -251,12 +251,12 @@ Exam 1 Retake
 
 <td width="33%">
 <sup>11/16 Wednesday</sup><br/>
-Thread Liveness
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/WorkQueue%20Demos">WorkQueue Demos</a>
 </td>
 
 <td width="33%">
 <sup>11/18 Friday</sup><br/>
-Lab: LinkListing
+[[Lab: PrimeFinder]]
 </td>
 </tr>
 
