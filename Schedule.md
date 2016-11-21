@@ -265,7 +265,7 @@ Exam 1 Retake
 <td nowrap><sup>14</sup></td>
 <td width="33%">
 <sup>11/21 Monday</sup><br/>
-SQL Basics<br/>
+[[Relational Databases]]<br/>
 <a href="https://usfca.instructure.com/courses/1563227/pages/sql-accounts">SQL Accounts</a>
 <div align="right"><sub>Project 4 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
