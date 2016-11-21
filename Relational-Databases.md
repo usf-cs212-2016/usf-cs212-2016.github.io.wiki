@@ -1,8 +1,8 @@
 ## Resources
 
-- [Relational Databases - Introduction (Slides)](#)
-- [Relational Databases - SQL (Slides)](#)
-- [SQL Demo (Writeup)](#)
+- [Relational Databases - Introduction (Slides)](https://drive.google.com/open?id=0BxYofk0iB_upQkdxdlZCOUZSYm8)
+- [Relational Databases - SQL (Slides)](https://drive.google.com/open?id=0BxYofk0iB_upblRyQ09qU1ExQkE)
+- [SQL Demo (Writeup)](https://drive.google.com/open?id=0BxYofk0iB_upSUV6Zm9CRWJMaGs)
 - [Contact Demo (Video)](https://youtu.be/MZ-YVJETFAA)
 
 ## SQL Accounts
