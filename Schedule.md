@@ -272,7 +272,8 @@ Exam 1 Retake
 
 <td width="33%">
 <sup>11/23 Wednesday</sup><br/>
-SQL Joins<br/>
+<a href="https://usfca.instructure.com/courses/1563227/assignments/6605882">Quiz: SQL Groups</a><br/>
+<a href="https://usfca.instructure.com/courses/1563227/assignments/6605887">Quiz: SQL Joins</a>
 </td>
 
 <td width="33%">
