@@ -45,7 +45,7 @@ It is important to develop the project **iteratively**. One possible breakdown o
 
 - Get `log4j2` working and start adding debug messages in your code. Once you are certain a class is working, disable debug messages for that class in your `log4j2.xml` file.
 
-- Consider extending your previous classes to create multithreaded versions. You may need to add additional functionality to your single-threaded versions, but this tends to make the debugging process simpler.
+- Consider extending your previous inverted index to create a thread-safe version. You may need to add additional functionality to your single-threaded versions, but this tends to make the debugging process simpler.
 
 - Create a thread-safe inverted index using the `synchronized` keyword. (Do not worry about efficiency yet.)
 
