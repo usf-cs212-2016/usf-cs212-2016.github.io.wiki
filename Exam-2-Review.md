@@ -44,11 +44,26 @@ The exam will cover topics on all of the lecture slides, homework assignments, q
 
 The assignments covered so far include:
 
-- Pending
+- [HTML Cleaner](https://github.com/usf-cs212-2016/template-htmlcleaner)  
+  *Yes, this may be on the exam even though it partially covers regular expressions. Regexes might appear on the exam in this context (parsing HTML or links), but there will not be any regex-specific questions like last time.*
+- [HeaderServer](https://github.com/usf-cs212-2016/template-headerserver) :star:  
+  *Yes, this may be on the exam even though it was an optional assignment.*
+- [ReadWriteLock](https://github.com/usf-cs212-2016/template-readwritelock)
+- [PrimeFinder](https://github.com/usf-cs212-2016/template-primefinder)
 
 The quizzes covered so far include:
 
-- Pending
+| Quiz Name | Original | Practice |
+|:----------|:---------|:---------|
+| Web: Basics | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2303270) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306298) |
+| Web: HTTP | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2305420) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306303) |
+| Web: Jetty | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2305423) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306300) |
+| Debugging | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2303264) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306306) |
+| Multithreading: Thread Basics | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2303263) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306301) |
+| Multithreading: Synchronization | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2303266) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306305) |
+| Multithreading: Work Queue | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2305969) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306299) |
+| SQL Grouping | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2303256) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306304) |
+| SQL Joins | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2303261) | [Link](https://usfca.instructure.com/courses/1563227/quizzes/2306302) |
 
 You can find all of the code and videos for this course thus far in the [[Schedule]]. If you have questions about an assignment, quiz, or lecture, please post on [Piazza](https://piazza.com/usfca/fall2016/cs212/home). You can post anonymously if you are uncomfortable with revealing your name to other students, or post privately if appropriate.
 
