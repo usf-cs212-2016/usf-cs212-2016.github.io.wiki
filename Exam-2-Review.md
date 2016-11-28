@@ -79,56 +79,58 @@ You can find all of the code and videos for this course thus far in the [[Schedu
 
 The following are some example topics that you may want to make sure you understand. This is a non-comprehensive list. Some of these topics may not appear on the exam and some topics not covered here may appear on the exam.
 
-- You should understand basics about the Internet versus the Web.
+- You should understand [basics about the Internet versus the Web](https://github.com/usf-cs212-2016/lectures/tree/master/Sockets).
 
-- You should understand how to create and use basic sockets to connect to a server.
+- You should understand how to [create and use basic sockets](https://github.com/usf-cs212-2016/lectures/tree/master/Sockets) to connect to a server.
 
-- You should understand how to create basic HTTP requests.
+- You should understand how to [create basic HTTP requests](https://github.com/usf-cs212-2016/lectures/tree/master/Sockets).
 
-- You should understand and be able to create basic HTML.
+- You should understand and be able to [create basic HTML](https://github.com/usf-cs212-2016/lectures/tree/master/Sockets).
 
-- You should understand the difference between static and dynamic web pages.
+- You should understand the difference between [static and dynamic web pages](https://github.com/usf-cs212-2016/lectures/tree/master/Servlets).
 
-- You should understand the basic client-server architecture used by Jetty and servlets.
+- You should understand the [basic client-server architecture](https://github.com/usf-cs212-2016/lectures/tree/master/Servlets) used by Jetty and servlets.
 
-- You should understand how to create dynamic web pages using Jetty and servlets.
+- You should understand how to [create dynamic web pages](https://github.com/usf-cs212-2016/lectures/tree/master/Servlets) using Jetty and servlets.
 
-- You should understand how to create, use, and modify cookies using Jetty.
+- You should understand how to [create, use, and modify cookies](https://github.com/usf-cs212-2016/lectures/tree/master/Sessions) using Jetty.
 
-- You should understand how to use assertions in Java using the `assert` keyword, and where it is (or is not) appropriate to use.
+- You should understand how to [use assertions in Java](https://github.com/usf-cs212-2016/lectures/tree/master/Debugging) using the `assert` keyword, and where it is (or is not) appropriate to use.
 
-- You should understand how to configure logging using Log4j2. If given a configuration file, you should be able to determine where log messages will go (file or console), which level log messages will be output (all, info, debug, etc.), and in what format.
+- You should understand how to [configure and use Log4j2](https://github.com/usf-cs212-2016/lectures/tree/master/Debugging) for logging and debugging. If given a [configuration file](https://github.com/usf-cs212-2016/lectures/blob/master/Debugging/src/log4j2.xml), you should be able to determine where log messages will go (file or console), which level log messages will be output (all, info, debug, etc.), and in what format.
 
-- You should understand the pros and cons to multithreading, and when to use multithreading.
+- You should understand the pros and cons to multithreading, and [when to use multithreading](https://github.com/usf-cs212-2016/lectures/tree/master/Thread%20Basics).
 
-- You should understand the different states a thread may be at any time, and how methods such as `start()`, `join()`, `wait()`, and `notifyAll()` affect a thread's state.
+- You should understand the [different states of a thread](https://github.com/usf-cs212-2016/lectures/tree/master/Thread%20Basics), and how methods such as `start()`, `join()`, `wait()`, and `notifyAll()` affect a thread's state.
 
-- You should understand how to use the `synchronized` keyword, and how the object used for the lock affects the number of threads that may enter a code block.
+- You should understand [how to use the `synchronized` keyword](https://github.com/usf-cs212-2016/lectures/tree/master/Thread%20Basics), and how the object used for the lock affects the number of threads that may enter a code block.
 
-- You should understand how to use a custom read/write lock instead of the `synchronized` keyword to protect access to shared data.
+- You should understand how to use a [custom read/write lock](https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading) instead of the `synchronized` keyword to protect access to shared data.
 
-- You should understand how to use the `volatile` keyword and when it is (or is not) appropriate to use.
+- You should understand how to use [the `volatile` keyword](https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading) and when it is (or is not) appropriate to use.
 
-- You should understand how to use a thread pool and work queue, and how they work.
+- You should understand how to use a [thread pool and work queue](https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading), and how they work.
 
-- You should understand how to create and use worker threads (using the `Runnable` interface or `Thread` class) versus how to create and use work (or tasks, `Runnable` objects) to be used with a work queue.
+- You should understand how to [create and use worker threads](https://github.com/usf-cs212-2016/lectures/tree/master/Thread%20Basics) (using the `Runnable` interface or `Thread` class) versus how to [create and use work](https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading) (or tasks, `Runnable` objects) to be used with a work queue.
 
-- You should understand the benefits of relational databases.
-
-- You should understand how to create and use different types of columns in SQL.
+- You should understand the benefits of [relational databases](https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Relational-Databases).
 
 - You should understand how to create and use statements in the [Data Definition Language (DDL)](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#sql-syntax-data-definition) of SQL. This includes the `CREATE`, `ALTER`, and `DROP` statements.
+
+- You should understand how to create and use different [types of columns](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/data-types.html) in SQL. This includes the `INTEGER`, `TINYINT`, `SMALLINT`, `BIGINT`, `NUMERIC`, `FLOAT`, `DOUBLE`, `CHAR`, `VARCHAR`, `ENUM`, `DATE`, `DATETIME`, and `TIMESTAMP` types. 
+
+- You should understand how to use the `PRIMARY KEY`, [`FOREIGN KEY`](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#create-table-foreign-keys), `UNIQUE`, `DEFAULT`, `NOT NULL`, and `AUTO_INCREMENT` keywords when [creating columns and tables](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#create-table) in SQL.
 
 - You should understand how to create and use statements in the [Data Manipulation Language (DML)](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#sql-syntax-data-manipulation) of SQL. This includes the `SELECT`, `INSERT`, `UPDATE`, and `DELETE` statements.
 
 - You should understand how to use different types of [`JOIN` statements](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#join) to combine results from multiple related tables in SQL. This includes `INNER JOIN`, `NATURAL JOIN`, `LEFT OUTER JOIN`, `RIGHT OUTER JOIN`, `NATURAL LEFT OUTER JOIN`, and `NATURAL RIGHT OUTER JOIN`.
 
-- You should understand how to sort results using the `ORDER BY` clause in a `SELECT` statement.
+- You should understand how to sort results using the `ORDER BY` clause in a [`SELECT` statement](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#select).
 
-- You should understand how to combine columnsand give columns aliases using the `AS` clause in a `SELECT` statement.
+- You should understand how to combine columns using the `CONCAT()` function and give columns aliases using the `AS` clause in a [`SELECT` statement](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#select).
 
-- You should understand how to combine rows using the `GROUP BY` clause (and [aggregate functions](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/functions.html#group-by-functions-and-modifiers)) in a `SELECT` statement.
+- You should understand how to combine rows using the `GROUP BY` clause (and [aggregate functions](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/functions.html#group-by-functions-and-modifiers)) in [`SELECT` statement](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#select).
 
-- You should understand how to filter results using the `WHERE` clause in a `SELECT` statement.
+- You should understand how to filter results using the `WHERE` clause in a [`SELECT` statement](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#select).
 
-- You should understand how to use functions like `CONCAT()`, `GROUP_CONCAT()`, `COUNT()`, `AVG()`, and `SUM()` in a `SELECT` statement.
+- You should understand how to use [aggregate functions](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/functions.html#group-by-functions-and-modifiers) like `GROUP_CONCAT()`, `COUNT()`, `AVG()`, and `SUM()` in a [`SELECT` statement](http://cs.usfca.edu/~cs212/docs/refman-5.5-en.html-chapter/sql-syntax.html#select).
