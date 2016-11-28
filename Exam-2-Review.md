@@ -40,7 +40,14 @@ You must be in-class for the retake. The retake format is the same as before, ex
 
 The exam will cover topics on all of the lecture slides, homework assignments, quizzes, and additional resources covered thus far in class. The lectures covered so far include:
 
-- Pending
+- [HTTP & Sockets](https://github.com/usf-cs212-2016/lectures/tree/master/Sockets)
+- [Jetty & Servlets](https://github.com/usf-cs212-2016/lectures/tree/master/Servlets)
+- [Cookies & Sessions](https://github.com/usf-cs212-2016/lectures/tree/master/Sessions)
+- [Logging](https://github.com/usf-cs212-2016/lectures/tree/master/Debugging)
+- [Thread Basics](https://github.com/usf-cs212-2016/lectures/tree/master/Thread%20Basics)
+- [Advanced Multithreading](https://github.com/usf-cs212-2016/lectures/tree/master/Advanced%20Multithreading)
+- [WorkQueue Demos](https://github.com/usf-cs212-2016/lectures/tree/master/WorkQueue%20Demos) :star: Only `WorkQueueDirectoryListing` may be on the exam.
+- [Relational Databases](https://github.com/usf-cs212-2016/usf-cs212-2016.github.io/wiki/Relational-Databases)
 
 The assignments covered so far include:
 
