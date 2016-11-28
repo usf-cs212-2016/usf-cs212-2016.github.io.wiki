@@ -287,7 +287,7 @@ Exam 1 Retake
 <td nowrap><sup>15</sup></td>
 <td width="33%">
 <sup>11/28 Monday</sup><br/>
-Exam 2 Review<br/>
+[[Exam 2 Review]]<br/>
 <a href="http://cs.usfca.edu/~cs212/docs/">Exam 2 Javadoc</a>
 </td>
 
