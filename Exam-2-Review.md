@@ -2,10 +2,10 @@
 
 The exam will take the entire class time of 65 minutes. The questions may consist of multiple choice (radio buttons), multiple answer (checkboxes), fill in the blank (text box), short answer (essay box), and short code snippets (essay box). The exam must be taken on the **lab computers** and will be conducted in Canvas. The exam is **closed-book closed-note** with these exceptions:
 
-  1. You may reference the [Java 8 API Documentation](http://docs.oracle.com/javase/8/docs/api/) and the [JUnit API Documentation](http://junit.org/junit4/javadoc/latest/index.html) on the lab computers.
+  1. You may reference the [CS 212 Documentation Website](http://cs.usfca.edu/~cs212/docs/) on the lab computers. This includes the Java 8 API, Jetty 9.3 API, Servlet 3.1 API, Log4j 2.7 API, and the MySQL 5.5 Reference Guide.
 
     <table><tbody><tr><td>
-    :warning: <em>The exam and the APIs above are the only websites you may have open. You may not browse to any other page. Examples of what is not allowed include: the official Java tutorials, code examples on Github or StackOverflow, lecture slides, YouTube videos, or the old quizzes on Canvas. This is not an exhaustive list. Any website not explicitly authorized should be considered unauthorized.</em>
+    :warning: <em>The exam and the documentation website above are the only websites you may have open. You may not browse to any other page. Examples of what is not allowed include: the official Java tutorials, code examples on Github or StackOverflow, lecture slides, YouTube videos, or the old quizzes on Canvas. This is not an exhaustive list. Any website not explicitly authorized should be considered unauthorized.</em>
     </td></tr></tbody></table>
 
   2. You may ask the instructor for clarification on an exam question.
@@ -14,9 +14,11 @@ The exam will take the entire class time of 65 minutes. The questions may consis
     :warning: <em>You may not copy from or consult with your fellow classmates (or anyone other than the instructor) during the exam. This includes copying from another student's computer monitor. Make sure you adjust your monitor when you arrive so it is not visible to others.</em>
     </td></tr></tbody></table>
 
+  3. :star: **New:** You may ask the instructor for a 1 blank page to use as scratch paper at the start of class. (You may not bring your own paper.) You will be asked to place your name on the page and return it at the end of the exam. 
+
 There is a 0 tolerance cheating policy: **any use of unauthorized materials will immediately result in a 0 on the exam**. As stated in the syllabus, honor code violations may also result in an immediate F for the entire course.
 
-This includes using your laptop or phone, opening any other program other than a browser on the lab computers, opening any other webpages other than Canvas or the Java 8 API, or opening any other pages in Canvas other than the exam.
+This includes using your laptop or phone, opening any other program other than a browser on the lab computers, opening any other webpages other than Canvas or the documentation website, or opening any other pages in Canvas other than the exam.
 
 <table><tbody><tr><td>
 :information_source: <em>Canvas may assign your exam a grade based on the questions that can be automatically graded—not including any essay-style questions. Those questions will be graded manually, and your score will be adjusted after that process is complete.</em>
@@ -26,7 +28,7 @@ This includes using your laptop or phone, opening any other program other than a
 
 You will have an opportunity to retake the exam during the next class period. You will be able to earn back a percentage of points that you missed on your original attempt. The exact percentage is determined by the exam average.
 
-There is no partial credit on the retake. You either correctly answer the question and get a percentage of the missed points back, or receive no additional credit.
+**There is no partial credit on the retake.** You either correctly answer the question and get a percentage of the missed points back, or receive no additional credit.
 
 You must be in-class for the retake. The retake format is the same as before, except that you can also consult the instructor for hints. The instructor will also go through hints for difficult questions on the board during the retake process.
 
