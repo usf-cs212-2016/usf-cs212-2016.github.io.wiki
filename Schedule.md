@@ -287,17 +287,20 @@ Exam 1 Retake
 <td nowrap><sup>15</sup></td>
 <td width="33%">
 <sup>11/28 Monday</sup><br/>
-Exam 2 Review
+Exam 2 Review<br/>
+<a href="http://cs.usfca.edu/~cs212/docs/">Exam 2 Javadoc</a>
 </td>
 
 <td width="33%">
 <sup>11/30 Wednesday</sup><br/>
-<strong>Exam 2</strong> :star: 
+<strong>Exam 2</strong> :star:<br/>
+<a href="http://cs.usfca.edu/~cs212/docs/">Exam 2 Javadoc</a>
 </td>
 
 <td width="33%">
 <sup>12/02 Friday</sup><br/>
-Exam 2 Retake
+Exam 2 Retake<br/>
+<a href="http://cs.usfca.edu/~cs212/docs/">Exam 2 Javadoc</a>
 </td>
 </tr>
 
