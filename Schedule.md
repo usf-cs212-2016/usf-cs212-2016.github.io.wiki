@@ -293,7 +293,7 @@ Exam 1 Retake
 
 <td width="33%">
 <sup>11/30 Wednesday</sup><br/>
-<strong>Exam 2</strong> :star:<br/>
+<strong><a href="https://usfca.instructure.com/courses/1563227/quizzes/2306397">Exam 2</a></strong> :star:<br/>
 <a href="http://cs.usfca.edu/~cs212/docs/">Exam 2 Javadoc</a>
 </td>
 
