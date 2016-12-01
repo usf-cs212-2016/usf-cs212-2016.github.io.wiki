@@ -328,7 +328,7 @@ Search Engine Demo
 <td nowrap><sup>FL</sup></td>
 <td width="33%">
 <sup>12/12 Monday</sup><br/>
-Finals Code Reviews<br/>
+[[Finals Code Reviews|Final Code Review]]<br/>
 <div align="right"><sub>Project 5 Checkpoint</sub> <sup><sub>:checkered_flag:</sub></sup></div>
 </td>
 
