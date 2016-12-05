@@ -316,7 +316,7 @@ Exam 2 Retake<br/>
 
 <td width="33%">
 <sup>12/07 Wednesday</sup><br/>
-Login Demo
+<a href="https://github.com/usf-cs212-2016/lectures/tree/master/Login%20Demo">Login Demo</a>
 <div align="right"><sub>Classes End</sub> <sup><sub>:calendar:</sub></sup></div>
 </td>
 
