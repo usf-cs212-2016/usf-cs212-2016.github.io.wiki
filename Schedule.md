@@ -309,7 +309,8 @@ Exam 2 Retake<br/>
 <td nowrap><sup>16</sup></td>
 <td width="33%">
 <sup>12/05 Monday</sup><br/>
-User Login Demo
+User Login Demo<br/>
+<a href="https://usfca.instructure.com/users/6166514/external_tools/108864"><em>BLUE Evaluations</em></a>
 </td>
 
 <td width="33%">
