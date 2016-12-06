@@ -310,7 +310,7 @@ Exam 2 Retake<br/>
 <td width="33%">
 <sup>12/05 Monday</sup><br/>
 <a href="https://github.com/usf-cs212-2016/lectures/tree/master/Jetty%20and%20JDBC">Jetty and JDBC</a><br/>
-<a href="https://usfca.instructure.com/users/6166514/external_tools/108864"><em>BLUE Evaluations</em></a><br/>
+<em>BLUE Evaluations</em> (Access in Canvas)<br/>
 <a href="https://goo.gl/forms/A5CbcJbTGn0BzLSF3"><em>Course Feedback</em></a>
 </td>
 
